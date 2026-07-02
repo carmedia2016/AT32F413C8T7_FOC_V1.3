@@ -1,0 +1,40 @@
+.\objects\foc.o: ..\User\FOC.c
+.\objects\foc.o: ..\CMSIS\at32f4xx.h
+.\objects\foc.o: ..\CMSIS\core_cm4.h
+.\objects\foc.o: D:\Program Files\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\foc.o: ..\CMSIS\core_cmInstr.h
+.\objects\foc.o: ..\CMSIS\cmsis_armcc.h
+.\objects\foc.o: ..\CMSIS\core_cmFunc.h
+.\objects\foc.o: ..\CMSIS\core_cmSimd.h
+.\objects\foc.o: ..\CMSIS\system_at32f4xx.h
+.\objects\foc.o: ..\CMSIS\at32f4xx_conf.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_acc.h
+.\objects\foc.o: ..\CMSIS\at32f4xx.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_adc.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_bkp.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_dbgmcu.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_dma.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_ertc.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_exti.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_flash.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_gpio.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_iwdg.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_pwr.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_rcc.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_rtc.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_tim.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_usart.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_wwdg.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_xmc.h
+.\objects\foc.o: ..\Library\inc\at32f4xx_syscfg.h
+.\objects\foc.o: ..\Library\inc\misc.h
+.\objects\foc.o: ..\CMSIS\arm_math.h
+.\objects\foc.o: ..\CMSIS\core_cm4.h
+.\objects\foc.o: D:\Program Files\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\foc.o: D:\Program Files\keil\ARM\ARMCC\Bin\..\include\math.h
+.\objects\foc.o: ..\User\hw_config.h
+.\objects\foc.o: ..\User\ADC.h
+.\objects\foc.o: ..\User\TIM1.h
+.\objects\foc.o: ..\User\Encoder.h
+.\objects\foc.o: ..\User\flux_observer.h
+.\objects\foc.o: ..\User\FOC.h

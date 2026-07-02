@@ -1,0 +1,1436 @@
+Component: ARM Compiler 5.06 update 2 (build 183) Tool: armlink [4d35b7]
+
+==============================================================================
+
+Section Cross References
+
+    system_at32f4xx.o(i.SetSysClock) refers to system_at32f4xx.o(i.SetSysClockTo200MHSI) for SetSysClockTo200MHSI
+    system_at32f4xx.o(i.SetSysClockTo200MHSI) refers to at32f4xx_rcc.o(i.RCC_StepModeCmd) for RCC_StepModeCmd
+    system_at32f4xx.o(i.SystemCoreClockUpdate) refers to system_at32f4xx.o(.data) for SystemCoreClock
+    system_at32f4xx.o(i.SystemInit) refers to system_at32f4xx.o(i.SetSysClock) for SetSysClock
+    startup_at32f413cx_md.o(RESET) refers to startup_at32f413cx_md.o(STACK) for __initial_sp
+    startup_at32f413cx_md.o(RESET) refers to startup_at32f413cx_md.o(.text) for Reset_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.NMI_Handler) for NMI_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.HardFault_Handler) for HardFault_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.MemManage_Handler) for MemManage_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.BusFault_Handler) for BusFault_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.UsageFault_Handler) for UsageFault_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.SVC_Handler) for SVC_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.DebugMon_Handler) for DebugMon_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.PendSV_Handler) for PendSV_Handler
+    startup_at32f413cx_md.o(RESET) refers to at32f4xx_it.o(i.SysTick_Handler) for SysTick_Handler
+    startup_at32f413cx_md.o(RESET) refers to foc.o(i.ADC1_2_IRQHandler) for ADC1_2_IRQHandler
+    startup_at32f413cx_md.o(RESET) refers to encoder.o(i.EXTI9_5_IRQHandler) for EXTI9_5_IRQHandler
+    startup_at32f413cx_md.o(RESET) refers to tim1.o(i.TMR1_BRK_TMR9_IRQHandler) for TMR1_BRK_TMR9_IRQHandler
+    startup_at32f413cx_md.o(RESET) refers to tim2.o(i.TMR2_GLOBAL_IRQHandler) for TMR2_GLOBAL_IRQHandler
+    startup_at32f413cx_md.o(RESET) refers to uart.o(i.USART1_IRQHandler) for USART1_IRQHandler
+    startup_at32f413cx_md.o(.text) refers to system_at32f4xx.o(i.SystemInit) for SystemInit
+    startup_at32f413cx_md.o(.text) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    at32f4xx_adc.o(i.ADC_Reset) refers to at32f4xx_rcc.o(i.RCC_APB2PeriphResetCmd) for RCC_APB2PeriphResetCmd
+    at32f4xx_bkp.o(i.BKP_Reset) refers to at32f4xx_rcc.o(i.RCC_BackupResetCmd) for RCC_BackupResetCmd
+    at32f4xx_flash.o(i.FLASH_EnableWriteProtect) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_EraseAllPages) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_EraseBank1AllPages) refers to at32f4xx_flash.o(i.FLASH_WaitForBank1Process) for FLASH_WaitForBank1Process
+    at32f4xx_flash.o(i.FLASH_EraseBank3AllPages) refers to at32f4xx_flash.o(i.FLASH_GetSlibState) for FLASH_GetSlibState
+    at32f4xx_flash.o(i.FLASH_EraseBank3AllPages) refers to at32f4xx_flash.o(i.FLASH_WaitForBank3Process) for FLASH_WaitForBank3Process
+    at32f4xx_flash.o(i.FLASH_ErasePage) refers to at32f4xx_flash.o(i.FLASH_WaitForBank3Process) for FLASH_WaitForBank3Process
+    at32f4xx_flash.o(i.FLASH_ErasePage) refers to at32f4xx_flash.o(i.FLASH_WaitForBank1Process) for FLASH_WaitForBank1Process
+    at32f4xx_flash.o(i.FLASH_EraseUserOptionBytes) refers to at32f4xx_flash.o(i.FLASH_GetReadProtectStatus) for FLASH_GetReadProtectStatus
+    at32f4xx_flash.o(i.FLASH_EraseUserOptionBytes) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_ProgramByte) refers to at32f4xx_flash.o(i.FLASH_WaitForBank1Process) for FLASH_WaitForBank1Process
+    at32f4xx_flash.o(i.FLASH_ProgramHalfWord) refers to at32f4xx_flash.o(i.FLASH_WaitForBank3Process) for FLASH_WaitForBank3Process
+    at32f4xx_flash.o(i.FLASH_ProgramHalfWord) refers to at32f4xx_flash.o(i.FLASH_WaitForBank1Process) for FLASH_WaitForBank1Process
+    at32f4xx_flash.o(i.FLASH_ProgramUserOptionByteData) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_ProgramWord) refers to at32f4xx_flash.o(i.FLASH_WaitForBank3Process) for FLASH_WaitForBank3Process
+    at32f4xx_flash.o(i.FLASH_ProgramWord) refers to at32f4xx_flash.o(i.FLASH_WaitForBank1Process) for FLASH_WaitForBank1Process
+    at32f4xx_flash.o(i.FLASH_ProgramWord) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_ReadProtectConfig) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_SlibDisable) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_SlibMainEnable) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_UserOptionByteConfig) refers to at32f4xx_flash.o(i.FLASH_WaitForProcess) for FLASH_WaitForProcess
+    at32f4xx_flash.o(i.FLASH_WaitForBank1Process) refers to at32f4xx_flash.o(i.FLASH_GetBank1Status) for FLASH_GetBank1Status
+    at32f4xx_flash.o(i.FLASH_WaitForBank3Process) refers to at32f4xx_flash.o(i.FLASH_GetBank3Status) for FLASH_GetBank3Status
+    at32f4xx_flash.o(i.FLASH_WaitForProcess) refers to at32f4xx_flash.o(i.FLASH_GetBank1Status) for FLASH_GetBank1Status
+    at32f4xx_gpio.o(i.GPIO_AFIOReset) refers to at32f4xx_rcc.o(i.RCC_APB2PeriphResetCmd) for RCC_APB2PeriphResetCmd
+    at32f4xx_gpio.o(i.GPIO_Reset) refers to at32f4xx_rcc.o(i.RCC_APB2PeriphResetCmd) for RCC_APB2PeriphResetCmd
+    at32f4xx_pwr.o(i.PWR_Reset) refers to at32f4xx_rcc.o(i.RCC_APB1PeriphResetCmd) for RCC_APB1PeriphResetCmd
+    at32f4xx_rcc.o(i.RCC_GetClocksFreq) refers to at32f4xx_rcc.o(.constdata) for APBAHBPscTable
+    at32f4xx_rcc.o(i.RCC_WaitForHSEStable) refers to at32f4xx_rcc.o(i.RCC_GetFlagStatus) for RCC_GetFlagStatus
+    at32f4xx_rcc.o(i.RCC_WaitForHSEStable) refers to at32f4xx_rcc.o(i.RCC_HSEENDelay) for RCC_HSEENDelay
+    at32f4xx_tim.o(i.TMR_ETRClockMode1Config) refers to at32f4xx_tim.o(i.TMR_ETRConfig) for TMR_ETRConfig
+    at32f4xx_tim.o(i.TMR_ETRClockMode2Config) refers to at32f4xx_tim.o(i.TMR_ETRConfig) for TMR_ETRConfig
+    at32f4xx_tim.o(i.TMR_ICInit) refers to at32f4xx_tim.o(i.TI1_Config) for TI1_Config
+    at32f4xx_tim.o(i.TMR_ICInit) refers to at32f4xx_tim.o(i.TMR_SetIC1DIV) for TMR_SetIC1DIV
+    at32f4xx_tim.o(i.TMR_ICInit) refers to at32f4xx_tim.o(i.TI2_Config) for TI2_Config
+    at32f4xx_tim.o(i.TMR_ICInit) refers to at32f4xx_tim.o(i.TMR_SetIC2DIV) for TMR_SetIC2DIV
+    at32f4xx_tim.o(i.TMR_ICInit) refers to at32f4xx_tim.o(i.TI3_Config) for TI3_Config
+    at32f4xx_tim.o(i.TMR_ICInit) refers to at32f4xx_tim.o(i.TMR_SetIC3DIV) for TMR_SetIC3DIV
+    at32f4xx_tim.o(i.TMR_ICInit) refers to at32f4xx_tim.o(i.TI4_Config) for TI4_Config
+    at32f4xx_tim.o(i.TMR_ICInit) refers to at32f4xx_tim.o(i.TMR_SetIC4DIV) for TMR_SetIC4DIV
+    at32f4xx_tim.o(i.TMR_ITRxExternalClockConfig) refers to at32f4xx_tim.o(i.TMR_SelectInputTrigger) for TMR_SelectInputTrigger
+    at32f4xx_tim.o(i.TMR_PWMIConfig) refers to at32f4xx_tim.o(i.TI1_Config) for TI1_Config
+    at32f4xx_tim.o(i.TMR_PWMIConfig) refers to at32f4xx_tim.o(i.TMR_SetIC1DIV) for TMR_SetIC1DIV
+    at32f4xx_tim.o(i.TMR_PWMIConfig) refers to at32f4xx_tim.o(i.TI2_Config) for TI2_Config
+    at32f4xx_tim.o(i.TMR_PWMIConfig) refers to at32f4xx_tim.o(i.TMR_SetIC2DIV) for TMR_SetIC2DIV
+    at32f4xx_tim.o(i.TMR_Reset) refers to at32f4xx_rcc.o(i.RCC_APB2PeriphResetCmd) for RCC_APB2PeriphResetCmd
+    at32f4xx_tim.o(i.TMR_Reset) refers to at32f4xx_rcc.o(i.RCC_APB1PeriphResetCmd) for RCC_APB1PeriphResetCmd
+    at32f4xx_tim.o(i.TMR_TIxExternalClockConfig) refers to at32f4xx_tim.o(i.TI2_Config) for TI2_Config
+    at32f4xx_tim.o(i.TMR_TIxExternalClockConfig) refers to at32f4xx_tim.o(i.TI1_Config) for TI1_Config
+    at32f4xx_tim.o(i.TMR_TIxExternalClockConfig) refers to at32f4xx_tim.o(i.TMR_SelectInputTrigger) for TMR_SelectInputTrigger
+    at32f4xx_usart.o(i.USART_Init) refers to at32f4xx_rcc.o(i.RCC_GetClocksFreq) for RCC_GetClocksFreq
+    at32f4xx_usart.o(i.USART_Reset) refers to at32f4xx_rcc.o(i.RCC_APB2PeriphResetCmd) for RCC_APB2PeriphResetCmd
+    at32f4xx_usart.o(i.USART_Reset) refers to at32f4xx_rcc.o(i.RCC_APB1PeriphResetCmd) for RCC_APB1PeriphResetCmd
+    hw_config.o(i.GPIO_Configuration) refers to at32f4xx_gpio.o(i.GPIO_StructInit) for GPIO_StructInit
+    hw_config.o(i.GPIO_Configuration) refers to at32f4xx_gpio.o(i.GPIO_Init) for GPIO_Init
+    hw_config.o(i.GPIO_Configuration) refers to at32f4xx_gpio.o(i.GPIO_PinsRemapConfig) for GPIO_PinsRemapConfig
+    hw_config.o(i.GPIO_Configuration) refers to at32f4xx_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    hw_config.o(i.NVIC_Configuration) refers to misc.o(i.NVIC_PriorityGroupConfig) for NVIC_PriorityGroupConfig
+    hw_config.o(i.NVIC_Configuration) refers to misc.o(i.NVIC_Init) for NVIC_Init
+    hw_config.o(i.NVIC_Configuration) refers to at32f4xx_gpio.o(i.GPIO_EXTILineConfig) for GPIO_EXTILineConfig
+    hw_config.o(i.NVIC_Configuration) refers to at32f4xx_exti.o(i.EXTI_Init) for EXTI_Init
+    hw_config.o(i.RCC_Configuration) refers to at32f4xx_rcc.o(i.RCC_APB2PeriphClockCmd) for RCC_APB2PeriphClockCmd
+    hw_config.o(i.RCC_Configuration) refers to at32f4xx_rcc.o(i.RCC_AHBPeriphClockCmd) for RCC_AHBPeriphClockCmd
+    hw_config.o(i.RCC_Configuration) refers to at32f4xx_rcc.o(i.RCC_APB1PeriphClockCmd) for RCC_APB1PeriphClockCmd
+    main.o(i.main) refers to hw_config.o(i.RCC_Configuration) for RCC_Configuration
+    main.o(i.main) refers to hw_config.o(i.GPIO_Configuration) for GPIO_Configuration
+    main.o(i.main) refers to uart.o(i.USART_Configuration) for USART_Configuration
+    main.o(i.main) refers to encoder.o(i.Encoder_init) for Encoder_init
+    main.o(i.main) refers to tim1.o(i.TIM1_Configuration) for TIM1_Configuration
+    main.o(i.main) refers to tim2.o(i.TIM2_Configuration) for TIM2_Configuration
+    main.o(i.main) refers to adc.o(i.ADC_init) for ADC_init
+    main.o(i.main) refers to hw_config.o(i.NVIC_Configuration) for NVIC_Configuration
+    main.o(i.main) refers to at32f4xx_gpio.o(i.GPIO_ReadInputDataBit) for GPIO_ReadInputDataBit
+    main.o(i.main) refers to encoder.o(i.ENC_Get_Electrical_Angle) for ENC_Get_Electrical_Angle
+    main.o(i.main) refers to adc.o(i.ADC_get_Vbus) for ADC_get_Vbus
+    main.o(i.main) refers to at32f4xx_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    main.o(i.main) refers to foc.o(i.FOC_init) for FOC_init
+    main.o(i.main) refers to flux_observer.o(i.flux_observer_init) for flux_observer_init
+    main.o(i.main) refers to tim1.o(i.TIM1_output) for TIM1_output
+    main.o(i.main) refers to at32f4xx_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    main.o(i.main) refers to uart.o(i.debug_data_out) for debug_data_out
+    main.o(i.main) refers to main.o(.data) for sys_state
+    main.o(i.main) refers to tim2.o(.data) for tim2_10ms_flag
+    foc.o(i.ADC1_2_IRQHandler) refers to at32f4xx_adc.o(i.ADC_GetINTStatus) for ADC_GetINTStatus
+    foc.o(i.ADC1_2_IRQHandler) refers to at32f4xx_gpio.o(i.GPIO_ResetBits) for GPIO_ResetBits
+    foc.o(i.ADC1_2_IRQHandler) refers to arm_sin_f32.o(.text) for arm_sin_f32
+    foc.o(i.ADC1_2_IRQHandler) refers to arm_cos_f32.o(.text) for arm_cos_f32
+    foc.o(i.ADC1_2_IRQHandler) refers to foc.o(i.IQ_PID_Proc) for IQ_PID_Proc
+    foc.o(i.ADC1_2_IRQHandler) refers to foc.o(i.ID_PID_Proc) for ID_PID_Proc
+    foc.o(i.ADC1_2_IRQHandler) refers to flux_observer.o(i.flux_observer) for flux_observer
+    foc.o(i.ADC1_2_IRQHandler) refers to foc.o(i.SVPWM_Calc) for SVPWM_Calc
+    foc.o(i.ADC1_2_IRQHandler) refers to tim1.o(i.TIM1_shutdown) for TIM1_shutdown
+    foc.o(i.ADC1_2_IRQHandler) refers to at32f4xx_gpio.o(i.GPIO_SetBits) for GPIO_SetBits
+    foc.o(i.ADC1_2_IRQHandler) refers to at32f4xx_adc.o(i.ADC_ClearINTPendingBit) for ADC_ClearINTPendingBit
+    foc.o(i.ADC1_2_IRQHandler) refers to adc.o(.data) for Ia_offset
+    foc.o(i.ADC1_2_IRQHandler) refers to foc.o(.bss) for Foc_input
+    foc.o(i.ADC1_2_IRQHandler) refers to main.o(.data) for motor_run_flag
+    foc.o(i.ADC1_2_IRQHandler) refers to flux_observer.o(.bss) for Foc_observer
+    foc.o(i.FOC_init) refers to foc.o(.bss) for Foc_input
+    foc.o(i.ID_PID_Proc) refers to foc.o(.bss) for Foc_input
+    foc.o(i.IQ_PID_Proc) refers to foc.o(.bss) for Foc_input
+    foc.o(i.SVPWM_Calc) refers to foc.o(.bss) for Foc_input
+    flux_observer.o(i.flux_observer) refers to arm_sin_f32.o(.text) for arm_sin_f32
+    flux_observer.o(i.flux_observer) refers to arm_cos_f32.o(.text) for arm_cos_f32
+    flux_observer.o(i.flux_observer) refers to flux_observer.o(.bss) for Foc_observer
+    flux_observer.o(i.flux_observer) refers to foc.o(.bss) for Foc_calc
+    flux_observer.o(i.flux_observer) refers to flux_observer.o(.data) for fluxR_in_wb
+    flux_observer.o(i.flux_observer_init) refers to flux_observer.o(.bss) for Foc_observer
+    flux_observer.o(i.flux_observer_init) refers to flux_observer.o(.data) for flux_in_wb
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_TimeBaseStructInit) for TMR_TimeBaseStructInit
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_TimeBaseInit) for TMR_TimeBaseInit
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OCStructInit) for TMR_OCStructInit
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OC1Init) for TMR_OC1Init
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OC2Init) for TMR_OC2Init
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OC3Init) for TMR_OC3Init
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OC4Init) for TMR_OC4Init
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OC1PreloadConfig) for TMR_OC1PreloadConfig
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OC2PreloadConfig) for TMR_OC2PreloadConfig
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OC3PreloadConfig) for TMR_OC3PreloadConfig
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_OC4PreloadConfig) for TMR_OC4PreloadConfig
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_BRKDTStructInit) for TMR_BRKDTStructInit
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_BRKDTConfig) for TMR_BRKDTConfig
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_ARPreloadConfig) for TMR_ARPreloadConfig
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_SelectOutputTrigger) for TMR_SelectOutputTrigger
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_ClearITPendingBit) for TMR_ClearITPendingBit
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_INTConfig) for TMR_INTConfig
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_Cmd) for TMR_Cmd
+    tim1.o(i.TIM1_Configuration) refers to at32f4xx_tim.o(i.TMR_CtrlPWMOutputs) for TMR_CtrlPWMOutputs
+    tim1.o(i.TIM1_Configuration) refers to tim1.o(.bss) for TMR_TimeBaseStructure
+    tim1.o(i.TIM1_output) refers to at32f4xx_tim.o(i.TMR_CtrlPWMOutputs) for TMR_CtrlPWMOutputs
+    tim1.o(i.TIM1_shutdown) refers to at32f4xx_tim.o(i.TMR_CtrlPWMOutputs) for TMR_CtrlPWMOutputs
+    tim1.o(i.TMR1_BRK_TMR9_IRQHandler) refers to at32f4xx_tim.o(i.TMR_GetFlagStatus) for TMR_GetFlagStatus
+    tim1.o(i.TMR1_BRK_TMR9_IRQHandler) refers to at32f4xx_tim.o(i.TMR_ClearITPendingBit) for TMR_ClearITPendingBit
+    tim1.o(i.TMR1_BRK_TMR9_IRQHandler) refers to tim1.o(i.TIM1_shutdown) for TIM1_shutdown
+    tim1.o(i.TMR1_BRK_TMR9_IRQHandler) refers to main.o(.data) for motor_run_flag
+    uart.o(i.USART1_IRQHandler) refers to at32f4xx_usart.o(i.USART_GetITStatus) for USART_GetITStatus
+    uart.o(i.USART1_IRQHandler) refers to at32f4xx_usart.o(i.USART_ClearITPendingBit) for USART_ClearITPendingBit
+    uart.o(i.USART1_IRQHandler) refers to at32f4xx_usart.o(i.USART_ReceiveData) for USART_ReceiveData
+    uart.o(i.USART1_IRQHandler) refers to uart.o(.data) for USART1_RxReady
+    uart.o(i.USART1_IRQHandler) refers to uart.o(.bss) for USART1_RxBuffer
+    uart.o(i.USART1_OUT) refers to at32f4xx_usart.o(i.USART_GetFlagStatus) for USART_GetFlagStatus
+    uart.o(i.USART1_OUT) refers to at32f4xx_usart.o(i.USART_SendData) for USART_SendData
+    uart.o(i.USART_Configuration) refers to at32f4xx_usart.o(i.USART_Init) for USART_Init
+    uart.o(i.USART_Configuration) refers to at32f4xx_usart.o(i.USART_Cmd) for USART_Cmd
+    uart.o(i.USART_Configuration) refers to uart.o(.bss) for USART_InitStructure
+    uart.o(i.debug_data_out) refers to uart.o(i.USART1_OUT) for USART1_OUT
+    uart.o(i.debug_data_out) refers to uart.o(.bss) for USART1_TxBuffer
+    uart.o(i.debug_data_out) refers to flux_observer.o(.bss) for Foc_observer
+    uart.o(i.debug_data_out) refers to uart.o(.data) for debug_data1
+    uart.o(i.debug_data_out) refers to flux_observer.o(.data) for fluxR_in_wb
+    adc.o(i.ADC_get_Vbus) refers to at32f4xx_adc.o(i.ADC_GetFlagStatus) for ADC_GetFlagStatus
+    adc.o(i.ADC_get_Vbus) refers to at32f4xx_adc.o(i.ADC_GetConversionValue) for ADC_GetConversionValue
+    adc.o(i.ADC_get_Vbus) refers to foc.o(.bss) for Foc_input
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_INTConfig) for ADC_INTConfig
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_ExternalTrigInjectedConvConfig) for ADC_ExternalTrigInjectedConvConfig
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_ExternalTrigInjectedConvCtrl) for ADC_ExternalTrigInjectedConvCtrl
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_InjectedSequencerLengthConfig) for ADC_InjectedSequencerLengthConfig
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_InjectedChannelConfig) for ADC_InjectedChannelConfig
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_ClearFlag) for ADC_ClearFlag
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_SoftwareStartInjectedConvCtrl) for ADC_SoftwareStartInjectedConvCtrl
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_GetFlagStatus) for ADC_GetFlagStatus
+    adc.o(i.ADC_get_offset) refers to at32f4xx_adc.o(i.ADC_GetInjectedConversionValue) for ADC_GetInjectedConversionValue
+    adc.o(i.ADC_get_offset) refers to adc.o(.data) for Ia_offset
+    adc.o(i.ADC_init) refers to at32f4xx_rcc.o(i.RCC_ADCCLKConfig) for RCC_ADCCLKConfig
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_Reset) for ADC_Reset
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_StructInit) for ADC_StructInit
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_Init) for ADC_Init
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_RegularChannelConfig) for ADC_RegularChannelConfig
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_Ctrl) for ADC_Ctrl
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_RstCalibration) for ADC_RstCalibration
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_GetResetCalibrationStatus) for ADC_GetResetCalibrationStatus
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_StartCalibration) for ADC_StartCalibration
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_GetCalibrationStatus) for ADC_GetCalibrationStatus
+    adc.o(i.ADC_init) refers to adc.o(i.ADC_get_offset) for ADC_get_offset
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_InjectedSequencerLengthConfig) for ADC_InjectedSequencerLengthConfig
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_InjectedChannelConfig) for ADC_InjectedChannelConfig
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_ExternalTrigInjectedConvCtrl) for ADC_ExternalTrigInjectedConvCtrl
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_ExternalTrigInjectedConvConfig) for ADC_ExternalTrigInjectedConvConfig
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_ClearFlag) for ADC_ClearFlag
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_INTConfig) for ADC_INTConfig
+    adc.o(i.ADC_init) refers to at32f4xx_adc.o(i.ADC_SoftwareStartConvCtrl) for ADC_SoftwareStartConvCtrl
+    encoder.o(i.ENC_Get_Electrical_Angle) refers to at32f4xx_tim.o(i.TMR_GetCounter) for TMR_GetCounter
+    encoder.o(i.ENC_Get_Electrical_Angle) refers to encoder.o(.data) for encoder_num
+    encoder.o(i.ENC_Get_init_Angle) refers to at32f4xx_tim.o(i.TMR_GetCounter) for TMR_GetCounter
+    encoder.o(i.ENC_Get_init_Angle) refers to at32f4xx_tim.o(i.TMR_SetCounter) for TMR_SetCounter
+    encoder.o(i.ENC_Get_init_Angle) refers to encoder.o(.data) for encoder_num
+    encoder.o(i.ENC_Get_offset_num) refers to at32f4xx_tim.o(i.TMR_GetCounter) for TMR_GetCounter
+    encoder.o(i.ENC_Get_offset_num) refers to encoder.o(.data) for encoder_offset_num
+    encoder.o(i.EXTI9_5_IRQHandler) refers to at32f4xx_exti.o(i.EXTI_GetIntStatus) for EXTI_GetIntStatus
+    encoder.o(i.EXTI9_5_IRQHandler) refers to at32f4xx_exti.o(i.EXTI_ClearIntPendingBit) for EXTI_ClearIntPendingBit
+    encoder.o(i.EXTI9_5_IRQHandler) refers to encoder.o(.data) for encoder_num
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_Reset) for TMR_Reset
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_TimeBaseStructInit) for TMR_TimeBaseStructInit
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_TimeBaseInit) for TMR_TimeBaseInit
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_EncoderInterfaceConfig) for TMR_EncoderInterfaceConfig
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_ICStructInit) for TMR_ICStructInit
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_ICInit) for TMR_ICInit
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_ClearFlag) for TMR_ClearFlag
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_INTConfig) for TMR_INTConfig
+    encoder.o(i.Encoder_init) refers to at32f4xx_tim.o(i.TMR_Cmd) for TMR_Cmd
+    encoder.o(i.Encoder_init) refers to encoder.o(.data) for encoder_offset_num
+    encoder.o(i.TIM3_IRQHandler) refers to at32f4xx_tim.o(i.TMR_GetINTStatus) for TMR_GetINTStatus
+    encoder.o(i.TIM3_IRQHandler) refers to at32f4xx_tim.o(i.TMR_ClearITPendingBit) for TMR_ClearITPendingBit
+    tim2.o(i.TIM2_Configuration) refers to at32f4xx_tim.o(i.TMR_ClearITPendingBit) for TMR_ClearITPendingBit
+    tim2.o(i.TIM2_Configuration) refers to at32f4xx_tim.o(i.TMR_TimeBaseStructInit) for TMR_TimeBaseStructInit
+    tim2.o(i.TIM2_Configuration) refers to at32f4xx_tim.o(i.TMR_TimeBaseInit) for TMR_TimeBaseInit
+    tim2.o(i.TIM2_Configuration) refers to at32f4xx_tim.o(i.TMR_INTConfig) for TMR_INTConfig
+    tim2.o(i.TIM2_Configuration) refers to at32f4xx_tim.o(i.TMR_Cmd) for TMR_Cmd
+    tim2.o(i.TMR2_GLOBAL_IRQHandler) refers to at32f4xx_tim.o(i.TMR_GetFlagStatus) for TMR_GetFlagStatus
+    tim2.o(i.TMR2_GLOBAL_IRQHandler) refers to at32f4xx_tim.o(i.TMR_ClearITPendingBit) for TMR_ClearITPendingBit
+    tim2.o(i.TMR2_GLOBAL_IRQHandler) refers to tim2.o(.data) for tim2_1ms_flag
+    arm_cos_f32.o(.text) refers to arm_common_tables.o(.constdata) for sinTable_f32
+    arm_sin_f32.o(.text) refers to arm_common_tables.o(.constdata) for sinTable_f32
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000D) for __rt_final_cpp
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$0000000F) for __rt_final_exit
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry8b.o(.ARM.Collect$$$$0000000A) for _main_cpp_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry9a.o(.ARM.Collect$$$$0000000B) for _main_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry5.o(.ARM.Collect$$$$00000004) for _main_scatterload
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry2.o(.ARM.Collect$$$$00000001) for _main_stk
+    entry2.o(.ARM.Collect$$$$00000001) refers to entry2.o(.ARM.Collect$$$$00002712) for __lit__00000000
+    entry2.o(.ARM.Collect$$$$00002712) refers to startup_at32f413cx_md.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to startup_at32f413cx_md.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    entry5.o(.ARM.Collect$$$$00000004) refers to init.o(.text) for __scatterload
+    entry9a.o(.ARM.Collect$$$$0000000B) refers to main.o(i.main) for main
+    entry9b.o(.ARM.Collect$$$$0000000C) refers to main.o(i.main) for main
+    init.o(.text) refers to entry5.o(.ARM.Collect$$$$00000004) for __main_after_scatterload
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing system_at32f4xx.o(.rev16_text), (4 bytes).
+    Removing system_at32f4xx.o(.revsh_text), (4 bytes).
+    Removing system_at32f4xx.o(.rrx_text), (6 bytes).
+    Removing system_at32f4xx.o(i.SystemCoreClockUpdate), (272 bytes).
+    Removing system_at32f4xx.o(.data), (20 bytes).
+    Removing startup_at32f413cx_md.o(HEAP), (512 bytes).
+    Removing at32f4xx_acc.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_acc.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_acc.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_acc.o(i.ACC_CAL_Choose), (28 bytes).
+    Removing at32f4xx_acc.o(i.ACC_ClearFlag), (40 bytes).
+    Removing at32f4xx_acc.o(i.ACC_EnterCALMode), (16 bytes).
+    Removing at32f4xx_acc.o(i.ACC_ExitCALMode), (20 bytes).
+    Removing at32f4xx_acc.o(i.ACC_GetFlagStatus), (24 bytes).
+    Removing at32f4xx_acc.o(i.ACC_GetHSICAL), (12 bytes).
+    Removing at32f4xx_acc.o(i.ACC_GetHSITRIM), (16 bytes).
+    Removing at32f4xx_acc.o(i.ACC_ITConfig), (36 bytes).
+    Removing at32f4xx_acc.o(i.ACC_ReadC1), (12 bytes).
+    Removing at32f4xx_acc.o(i.ACC_ReadC2), (12 bytes).
+    Removing at32f4xx_acc.o(i.ACC_ReadC3), (12 bytes).
+    Removing at32f4xx_acc.o(i.ACC_SetStep), (20 bytes).
+    Removing at32f4xx_acc.o(i.ACC_WriteC1), (12 bytes).
+    Removing at32f4xx_acc.o(i.ACC_WriteC2), (12 bytes).
+    Removing at32f4xx_acc.o(i.ACC_WriteC3), (12 bytes).
+    Removing at32f4xx_adc.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_adc.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_adc.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_adc.o(i.ADC_AnalogWDGCtrl), (20 bytes).
+    Removing at32f4xx_adc.o(i.ADC_AnalogWDGSingleChannelConfig), (16 bytes).
+    Removing at32f4xx_adc.o(i.ADC_AnalogWDGThresholdsConfig), (6 bytes).
+    Removing at32f4xx_adc.o(i.ADC_AutoInjectedConvCtrl), (22 bytes).
+    Removing at32f4xx_adc.o(i.ADC_DMACtrl), (22 bytes).
+    Removing at32f4xx_adc.o(i.ADC_DiscModeChannelCountConfig), (24 bytes).
+    Removing at32f4xx_adc.o(i.ADC_DiscModeCtrl), (22 bytes).
+    Removing at32f4xx_adc.o(i.ADC_ExternalTrigConvCtrl), (22 bytes).
+    Removing at32f4xx_adc.o(i.ADC_GetDualModeConversionValue), (12 bytes).
+    Removing at32f4xx_adc.o(i.ADC_GetSoftwareStartConvStatus), (20 bytes).
+    Removing at32f4xx_adc.o(i.ADC_GetSoftwareStartInjectedConvCtrlStatus), (20 bytes).
+    Removing at32f4xx_adc.o(i.ADC_InjectedDiscModeCtrl), (22 bytes).
+    Removing at32f4xx_adc.o(i.ADC_SetInjectedOffset), (20 bytes).
+    Removing at32f4xx_adc.o(i.ADC_TempSensorVrefintCtrl), (36 bytes).
+    Removing at32f4xx_bkp.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_bkp.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_bkp.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_ClearFlag), (20 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_ClearIntPendingBit), (20 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_GetFlagStatus), (12 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_GetIntStatus), (12 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_IntConfig), (12 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_RTCOutputConfig), (28 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_ReadBackupReg), (28 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_Reset), (16 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_SetRTCCalValue), (28 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_TamperPinCmd), (12 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_TamperPinLvConfig), (12 bytes).
+    Removing at32f4xx_bkp.o(i.BKP_WriteBackupReg), (28 bytes).
+    Removing at32f4xx_dma.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_dma.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_dma.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_dma.o(i.DMA_ChannelEnable), (24 bytes).
+    Removing at32f4xx_dma.o(i.DMA_ClearFlag), (28 bytes).
+    Removing at32f4xx_dma.o(i.DMA_ClearITPendingBit), (28 bytes).
+    Removing at32f4xx_dma.o(i.DMA_DefaultInitParaConfig), (26 bytes).
+    Removing at32f4xx_dma.o(i.DMA_Flexible_Config), (198 bytes).
+    Removing at32f4xx_dma.o(i.DMA_GetCurrDataCounter), (8 bytes).
+    Removing at32f4xx_dma.o(i.DMA_GetFlagStatus), (44 bytes).
+    Removing at32f4xx_dma.o(i.DMA_GetITStatus), (44 bytes).
+    Removing at32f4xx_dma.o(i.DMA_INTConfig), (18 bytes).
+    Removing at32f4xx_dma.o(i.DMA_Init), (60 bytes).
+    Removing at32f4xx_dma.o(i.DMA_Reset), (332 bytes).
+    Removing at32f4xx_dma.o(i.DMA_SetCurrDataCounter), (4 bytes).
+    Removing at32f4xx_ertc.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_ertc.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_ertc.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_exti.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_exti.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_exti.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_exti.o(i.EXTI_ClearFlag), (12 bytes).
+    Removing at32f4xx_exti.o(i.EXTI_GenerateSWInt), (16 bytes).
+    Removing at32f4xx_exti.o(i.EXTI_GetFlagStatus), (24 bytes).
+    Removing at32f4xx_exti.o(i.EXTI_Reset), (36 bytes).
+    Removing at32f4xx_exti.o(i.EXTI_StructInit), (16 bytes).
+    Removing at32f4xx_flash.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_flash.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_flash.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_Bank3EncEndAddrConfig), (152 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_ClearFlag), (24 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_EnableWriteProtect), (204 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_EraseAllPages), (68 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_EraseBank1AllPages), (68 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_EraseBank3AllPages), (96 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_ErasePage), (180 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_EraseUserOptionBytes), (160 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetBank1Status), (52 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetBank3Status), (52 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetFlagStatus), (72 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetReadProtectStatus), (24 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetSlibCurCnt), (16 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetSlibDataStartPage), (16 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetSlibEndPage), (12 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetSlibInstrStartPage), (16 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetSlibStartPage), (16 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetSlibState), (24 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetStatus), (52 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetUserOptionByte), (12 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_GetWriteProtectStatus), (12 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_INTConfig), (88 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_Lock), (20 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_LockBank1), (20 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_LockBank3), (24 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_ProgramByte), (100 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_ProgramHalfWord), (164 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_ProgramUserOptionByteData), (88 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_ProgramWord), (168 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_ReadProtectConfig), (164 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_SlibDisable), (52 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_SlibMainEnable), (144 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_Unlock), (24 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_UnlockBank1), (24 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_UnlockBank3), (32 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_UserOptionByteConfig), (104 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_WaitForBank1Process), (38 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_WaitForBank3Process), (38 bytes).
+    Removing at32f4xx_flash.o(i.FLASH_WaitForProcess), (38 bytes).
+    Removing at32f4xx_gpio.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_gpio.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_gpio.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_AFIOReset), (20 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_ETH_MediaInterfaceConfig), (12 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_EventOutputCmd), (12 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_EventOutputConfig), (32 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_PinsLockConfig), (18 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_ReadInputData), (8 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_ReadOutputData), (8 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_ReadOutputDataBit), (18 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_Reset), (144 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_Write), (4 bytes).
+    Removing at32f4xx_gpio.o(i.GPIO_WriteBit), (10 bytes).
+    Removing at32f4xx_iwdg.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_iwdg.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_iwdg.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_iwdg.o(i.IWDG_Enable), (16 bytes).
+    Removing at32f4xx_iwdg.o(i.IWDG_GetFlagStatus), (24 bytes).
+    Removing at32f4xx_iwdg.o(i.IWDG_KeyRegWrite), (12 bytes).
+    Removing at32f4xx_iwdg.o(i.IWDG_ReloadCounter), (16 bytes).
+    Removing at32f4xx_iwdg.o(i.IWDG_SetPrescaler), (12 bytes).
+    Removing at32f4xx_iwdg.o(i.IWDG_SetReload), (12 bytes).
+    Removing at32f4xx_pwr.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_pwr.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_pwr.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_BackupAccessCtrl), (12 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_ClearFlag), (20 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_EnterSTANDBYMode), (52 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_EnterSTOPMode), (60 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_EnterSleepMode), (32 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_GetFlagStatus), (24 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_PVDCtrl), (12 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_PVDLevelConfig), (24 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_Reset), (22 bytes).
+    Removing at32f4xx_pwr.o(i.PWR_WakeUpPinCtrl), (12 bytes).
+    Removing at32f4xx_rcc.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_rcc.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_rcc.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_AHBCLKConfig), (24 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_APB1CLKConfig), (24 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_APB2CLKConfig), (24 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_BackupResetCmd), (12 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_CLKOUTConfig), (108 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_ClearFlag), (20 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_ClearINTPendingBit), (12 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_GetFlagStatus), (60 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_GetINTStatus), (24 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_GetSYSCLKSelction), (16 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_HSEClockFailureDetectorCmd), (12 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_HSEConfig), (76 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_HSEENDelay), (12 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_HSI2SYS48M), (48 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_HSI2USB48M), (48 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_HSICmd), (12 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_INTConfig), (32 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_LSEConfig), (52 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_LSICmd), (12 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_MCO2TMR10), (36 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_PLLCmd), (12 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_PLLConfig), (36 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_RTCCLKCmd), (12 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_RTCCLKConfig), (16 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_Reset), (96 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_SYSCLKConfig), (24 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_SetHSICalibValue), (44 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_SetHSITweakValue), (24 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_USBCLKConfig), (24 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_USBINTRemap), (36 bytes).
+    Removing at32f4xx_rcc.o(i.RCC_WaitForHSEStable), (64 bytes).
+    Removing at32f4xx_syscfg.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_syscfg.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_syscfg.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_tim.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_tim.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_tim.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_tim.o(i.TMR_CCPreloadControl), (24 bytes).
+    Removing at32f4xx_tim.o(i.TMR_CCxCmd), (30 bytes).
+    Removing at32f4xx_tim.o(i.TMR_CCxNCmd), (30 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ClearOC1Ref), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ClearOC2Ref), (24 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ClearOC3Ref), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ClearOC4Ref), (24 bytes).
+    Removing at32f4xx_tim.o(i.TMR_CounterModeConfig), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_DIVConfig), (6 bytes).
+    Removing at32f4xx_tim.o(i.TMR_DMACmd), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_DMAConfig), (10 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ETRClockMode1Config), (54 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ETRClockMode2Config), (32 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ETRConfig), (28 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ForcedOC1Config), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ForcedOC2Config), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ForcedOC3Config), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ForcedOC4Config), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_GenerateEvent), (4 bytes).
+    Removing at32f4xx_tim.o(i.TMR_GetCapture1), (6 bytes).
+    Removing at32f4xx_tim.o(i.TMR_GetCapture2), (6 bytes).
+    Removing at32f4xx_tim.o(i.TMR_GetCapture3), (6 bytes).
+    Removing at32f4xx_tim.o(i.TMR_GetCapture4), (6 bytes).
+    Removing at32f4xx_tim.o(i.TMR_GetDIV), (6 bytes).
+    Removing at32f4xx_tim.o(i.TMR_GetINTStatus), (34 bytes).
+    Removing at32f4xx_tim.o(i.TMR_ITRxExternalClockConfig), (24 bytes).
+    Removing at32f4xx_tim.o(i.TMR_InternalClockConfig), (12 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC1FastConfig), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC1NPolarityConfig), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC1PolarityConfig), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC2FastConfig), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC2NPolarityConfig), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC2PolarityConfig), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC3FastConfig), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC3NPolarityConfig), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC3PolarityConfig), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC4FastConfig), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_OC4PolarityConfig), (26 bytes).
+    Removing at32f4xx_tim.o(i.TMR_PWMIConfig), (124 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectCCDMA), (24 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectHALL), (24 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectHallSensor), (24 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectInputTrigger), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectMasterSlaveMode), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectOCxM), (82 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectOnePulseMode), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectPlusMode), (56 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SelectSlaveMode), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SetAutoreload), (4 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SetClockDivision), (18 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SetCompare1), (4 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SetCompare2), (4 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SetCompare3), (4 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SetCompare4), (4 bytes).
+    Removing at32f4xx_tim.o(i.TMR_SetCounter), (4 bytes).
+    Removing at32f4xx_tim.o(i.TMR_TIxExternalClockConfig), (62 bytes).
+    Removing at32f4xx_tim.o(i.TMR_UpdateDisableConfig), (24 bytes).
+    Removing at32f4xx_tim.o(i.TMR_UpdateRequestConfig), (24 bytes).
+    Removing at32f4xx_usart.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_usart.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_usart.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_usart.o(i.USART_ClearFlag), (18 bytes).
+    Removing at32f4xx_usart.o(i.USART_ClockInit), (34 bytes).
+    Removing at32f4xx_usart.o(i.USART_ClockStructInit), (12 bytes).
+    Removing at32f4xx_usart.o(i.USART_DMACmd), (18 bytes).
+    Removing at32f4xx_usart.o(i.USART_HalfDuplexCmd), (24 bytes).
+    Removing at32f4xx_usart.o(i.USART_INTConfig), (74 bytes).
+    Removing at32f4xx_usart.o(i.USART_IrDACmd), (24 bytes).
+    Removing at32f4xx_usart.o(i.USART_IrDAConfig), (18 bytes).
+    Removing at32f4xx_usart.o(i.USART_LINBreakDetectLengthConfig), (18 bytes).
+    Removing at32f4xx_usart.o(i.USART_LINCmd), (24 bytes).
+    Removing at32f4xx_usart.o(i.USART_OneBitMethodCmd), (24 bytes).
+    Removing at32f4xx_usart.o(i.USART_OverSampling8Cmd), (22 bytes).
+    Removing at32f4xx_usart.o(i.USART_ReceiverWakeUpCmd), (24 bytes).
+    Removing at32f4xx_usart.o(i.USART_Reset), (156 bytes).
+    Removing at32f4xx_usart.o(i.USART_SendBreak), (10 bytes).
+    Removing at32f4xx_usart.o(i.USART_SetAddress), (18 bytes).
+    Removing at32f4xx_usart.o(i.USART_SetGuardTime), (16 bytes).
+    Removing at32f4xx_usart.o(i.USART_SetPrescaler), (16 bytes).
+    Removing at32f4xx_usart.o(i.USART_SmartCardCmd), (24 bytes).
+    Removing at32f4xx_usart.o(i.USART_SmartCardNACKCmd), (24 bytes).
+    Removing at32f4xx_usart.o(i.USART_StructInit), (24 bytes).
+    Removing at32f4xx_usart.o(i.USART_WakeUpConfig), (18 bytes).
+    Removing at32f4xx_xmc.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_xmc.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_xmc.o(.rrx_text), (6 bytes).
+    Removing misc.o(.rev16_text), (4 bytes).
+    Removing misc.o(.revsh_text), (4 bytes).
+    Removing misc.o(.rrx_text), (6 bytes).
+    Removing misc.o(i.NVIC_SetVectorTable), (20 bytes).
+    Removing misc.o(i.NVIC_SystemLPConfig), (32 bytes).
+    Removing misc.o(i.SysTick_CLKSourceConfig), (40 bytes).
+    Removing hw_config.o(.rev16_text), (4 bytes).
+    Removing hw_config.o(.revsh_text), (4 bytes).
+    Removing hw_config.o(.rrx_text), (6 bytes).
+    Removing main.o(.rev16_text), (4 bytes).
+    Removing main.o(.revsh_text), (4 bytes).
+    Removing main.o(.rrx_text), (6 bytes).
+    Removing at32f4xx_it.o(.rev16_text), (4 bytes).
+    Removing at32f4xx_it.o(.revsh_text), (4 bytes).
+    Removing at32f4xx_it.o(.rrx_text), (6 bytes).
+    Removing foc.o(.rev16_text), (4 bytes).
+    Removing foc.o(.revsh_text), (4 bytes).
+    Removing foc.o(.rrx_text), (6 bytes).
+    Removing flux_observer.o(.rev16_text), (4 bytes).
+    Removing flux_observer.o(.revsh_text), (4 bytes).
+    Removing flux_observer.o(.rrx_text), (6 bytes).
+    Removing tim1.o(.rev16_text), (4 bytes).
+    Removing tim1.o(.revsh_text), (4 bytes).
+    Removing tim1.o(.rrx_text), (6 bytes).
+    Removing uart.o(.rev16_text), (4 bytes).
+    Removing uart.o(.revsh_text), (4 bytes).
+    Removing uart.o(.rrx_text), (6 bytes).
+    Removing adc.o(.rev16_text), (4 bytes).
+    Removing adc.o(.revsh_text), (4 bytes).
+    Removing adc.o(.rrx_text), (6 bytes).
+    Removing encoder.o(.rev16_text), (4 bytes).
+    Removing encoder.o(.revsh_text), (4 bytes).
+    Removing encoder.o(.rrx_text), (6 bytes).
+    Removing encoder.o(i.ENC_Get_init_Angle), (44 bytes).
+    Removing encoder.o(i.ENC_Get_offset_num), (24 bytes).
+    Removing encoder.o(i.TIM3_IRQHandler), (28 bytes).
+    Removing tim2.o(.rev16_text), (4 bytes).
+    Removing tim2.o(.revsh_text), (4 bytes).
+    Removing tim2.o(.rrx_text), (6 bytes).
+    Removing arm_cos_f32.o(.rev16_text), (4 bytes).
+    Removing arm_cos_f32.o(.revsh_text), (4 bytes).
+    Removing arm_cos_f32.o(.rrx_text), (6 bytes).
+    Removing arm_sin_f32.o(.rev16_text), (4 bytes).
+    Removing arm_sin_f32.o(.revsh_text), (4 bytes).
+    Removing arm_sin_f32.o(.rrx_text), (6 bytes).
+    Removing arm_common_tables.o(.rev16_text), (4 bytes).
+    Removing arm_common_tables.o(.revsh_text), (4 bytes).
+    Removing arm_common_tables.o(.rrx_text), (6 bytes).
+    Removing arm_common_tables.o(.constdata), (2048 bytes).
+    Removing arm_common_tables.o(.constdata), (128 bytes).
+    Removing arm_common_tables.o(.constdata), (256 bytes).
+    Removing arm_common_tables.o(.constdata), (512 bytes).
+    Removing arm_common_tables.o(.constdata), (1024 bytes).
+    Removing arm_common_tables.o(.constdata), (2048 bytes).
+    Removing arm_common_tables.o(.constdata), (4096 bytes).
+    Removing arm_common_tables.o(.constdata), (8192 bytes).
+    Removing arm_common_tables.o(.constdata), (16384 bytes).
+    Removing arm_common_tables.o(.constdata), (32768 bytes).
+    Removing arm_common_tables.o(.constdata), (96 bytes).
+    Removing arm_common_tables.o(.constdata), (192 bytes).
+    Removing arm_common_tables.o(.constdata), (384 bytes).
+    Removing arm_common_tables.o(.constdata), (768 bytes).
+    Removing arm_common_tables.o(.constdata), (1536 bytes).
+    Removing arm_common_tables.o(.constdata), (3072 bytes).
+    Removing arm_common_tables.o(.constdata), (6144 bytes).
+    Removing arm_common_tables.o(.constdata), (12288 bytes).
+    Removing arm_common_tables.o(.constdata), (24576 bytes).
+    Removing arm_common_tables.o(.constdata), (48 bytes).
+    Removing arm_common_tables.o(.constdata), (96 bytes).
+    Removing arm_common_tables.o(.constdata), (192 bytes).
+    Removing arm_common_tables.o(.constdata), (384 bytes).
+    Removing arm_common_tables.o(.constdata), (768 bytes).
+    Removing arm_common_tables.o(.constdata), (1536 bytes).
+    Removing arm_common_tables.o(.constdata), (3072 bytes).
+    Removing arm_common_tables.o(.constdata), (6144 bytes).
+    Removing arm_common_tables.o(.constdata), (12288 bytes).
+    Removing arm_common_tables.o(.constdata), (128 bytes).
+    Removing arm_common_tables.o(.constdata), (256 bytes).
+    Removing arm_common_tables.o(.constdata), (40 bytes).
+    Removing arm_common_tables.o(.constdata), (96 bytes).
+    Removing arm_common_tables.o(.constdata), (112 bytes).
+    Removing arm_common_tables.o(.constdata), (416 bytes).
+    Removing arm_common_tables.o(.constdata), (880 bytes).
+    Removing arm_common_tables.o(.constdata), (896 bytes).
+    Removing arm_common_tables.o(.constdata), (3600 bytes).
+    Removing arm_common_tables.o(.constdata), (7616 bytes).
+    Removing arm_common_tables.o(.constdata), (8064 bytes).
+    Removing arm_common_tables.o(.constdata), (24 bytes).
+    Removing arm_common_tables.o(.constdata), (48 bytes).
+    Removing arm_common_tables.o(.constdata), (112 bytes).
+    Removing arm_common_tables.o(.constdata), (224 bytes).
+    Removing arm_common_tables.o(.constdata), (480 bytes).
+    Removing arm_common_tables.o(.constdata), (960 bytes).
+    Removing arm_common_tables.o(.constdata), (1984 bytes).
+    Removing arm_common_tables.o(.constdata), (3968 bytes).
+    Removing arm_common_tables.o(.constdata), (8064 bytes).
+    Removing arm_common_tables.o(.constdata), (128 bytes).
+    Removing arm_common_tables.o(.constdata), (256 bytes).
+    Removing arm_common_tables.o(.constdata), (512 bytes).
+    Removing arm_common_tables.o(.constdata), (1024 bytes).
+    Removing arm_common_tables.o(.constdata), (2048 bytes).
+    Removing arm_common_tables.o(.constdata), (4096 bytes).
+    Removing arm_common_tables.o(.constdata), (8192 bytes).
+    Removing arm_common_tables.o(.constdata), (16384 bytes).
+    Removing arm_common_tables.o(.constdata), (2052 bytes).
+    Removing arm_common_tables.o(.constdata), (1026 bytes).
+
+392 unused section(s) (total 224188 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ..\CMSIS\system_at32f4xx.c               0x00000000   Number         0  system_at32f4xx.o ABSOLUTE
+    ..\CommonTables\arm_common_tables.c      0x00000000   Number         0  arm_common_tables.o ABSOLUTE
+    ..\FastMathFunctions\arm_cos_f32.c       0x00000000   Number         0  arm_cos_f32.o ABSOLUTE
+    ..\FastMathFunctions\arm_sin_f32.c       0x00000000   Number         0  arm_sin_f32.o ABSOLUTE
+    ..\Library\src\at32f4xx_acc.c            0x00000000   Number         0  at32f4xx_acc.o ABSOLUTE
+    ..\Library\src\at32f4xx_adc.c            0x00000000   Number         0  at32f4xx_adc.o ABSOLUTE
+    ..\Library\src\at32f4xx_bkp.c            0x00000000   Number         0  at32f4xx_bkp.o ABSOLUTE
+    ..\Library\src\at32f4xx_dma.c            0x00000000   Number         0  at32f4xx_dma.o ABSOLUTE
+    ..\Library\src\at32f4xx_ertc.c           0x00000000   Number         0  at32f4xx_ertc.o ABSOLUTE
+    ..\Library\src\at32f4xx_exti.c           0x00000000   Number         0  at32f4xx_exti.o ABSOLUTE
+    ..\Library\src\at32f4xx_flash.c          0x00000000   Number         0  at32f4xx_flash.o ABSOLUTE
+    ..\Library\src\at32f4xx_gpio.c           0x00000000   Number         0  at32f4xx_gpio.o ABSOLUTE
+    ..\Library\src\at32f4xx_iwdg.c           0x00000000   Number         0  at32f4xx_iwdg.o ABSOLUTE
+    ..\Library\src\at32f4xx_pwr.c            0x00000000   Number         0  at32f4xx_pwr.o ABSOLUTE
+    ..\Library\src\at32f4xx_rcc.c            0x00000000   Number         0  at32f4xx_rcc.o ABSOLUTE
+    ..\Library\src\at32f4xx_syscfg.c         0x00000000   Number         0  at32f4xx_syscfg.o ABSOLUTE
+    ..\Library\src\at32f4xx_tim.c            0x00000000   Number         0  at32f4xx_tim.o ABSOLUTE
+    ..\Library\src\at32f4xx_usart.c          0x00000000   Number         0  at32f4xx_usart.o ABSOLUTE
+    ..\Library\src\at32f4xx_xmc.c            0x00000000   Number         0  at32f4xx_xmc.o ABSOLUTE
+    ..\Library\src\misc.c                    0x00000000   Number         0  misc.o ABSOLUTE
+    ..\Startup\startup_at32f413cx_md.s       0x00000000   Number         0  startup_at32f413cx_md.o ABSOLUTE
+    ..\User\ADC.c                            0x00000000   Number         0  adc.o ABSOLUTE
+    ..\User\Encoder.c                        0x00000000   Number         0  encoder.o ABSOLUTE
+    ..\User\FOC.c                            0x00000000   Number         0  foc.o ABSOLUTE
+    ..\User\TIM1.c                           0x00000000   Number         0  tim1.o ABSOLUTE
+    ..\User\TIM2.c                           0x00000000   Number         0  tim2.o ABSOLUTE
+    ..\User\UART.c                           0x00000000   Number         0  uart.o ABSOLUTE
+    ..\User\at32f4xx_it.c                    0x00000000   Number         0  at32f4xx_it.o ABSOLUTE
+    ..\User\flux_observer.c                  0x00000000   Number         0  flux_observer.o ABSOLUTE
+    ..\User\hw_config.c                      0x00000000   Number         0  hw_config.o ABSOLUTE
+    ..\User\main.c                           0x00000000   Number         0  main.o ABSOLUTE
+    ..\\CMSIS\\system_at32f4xx.c             0x00000000   Number         0  system_at32f4xx.o ABSOLUTE
+    ..\\CommonTables\\arm_common_tables.c    0x00000000   Number         0  arm_common_tables.o ABSOLUTE
+    ..\\FastMathFunctions\\arm_cos_f32.c     0x00000000   Number         0  arm_cos_f32.o ABSOLUTE
+    ..\\FastMathFunctions\\arm_sin_f32.c     0x00000000   Number         0  arm_sin_f32.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_acc.c         0x00000000   Number         0  at32f4xx_acc.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_adc.c         0x00000000   Number         0  at32f4xx_adc.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_bkp.c         0x00000000   Number         0  at32f4xx_bkp.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_dma.c         0x00000000   Number         0  at32f4xx_dma.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_ertc.c        0x00000000   Number         0  at32f4xx_ertc.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_exti.c        0x00000000   Number         0  at32f4xx_exti.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_flash.c       0x00000000   Number         0  at32f4xx_flash.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_gpio.c        0x00000000   Number         0  at32f4xx_gpio.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_iwdg.c        0x00000000   Number         0  at32f4xx_iwdg.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_pwr.c         0x00000000   Number         0  at32f4xx_pwr.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_rcc.c         0x00000000   Number         0  at32f4xx_rcc.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_syscfg.c      0x00000000   Number         0  at32f4xx_syscfg.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_tim.c         0x00000000   Number         0  at32f4xx_tim.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_usart.c       0x00000000   Number         0  at32f4xx_usart.o ABSOLUTE
+    ..\\Library\\src\\at32f4xx_xmc.c         0x00000000   Number         0  at32f4xx_xmc.o ABSOLUTE
+    ..\\Library\\src\\misc.c                 0x00000000   Number         0  misc.o ABSOLUTE
+    ..\\User\\ADC.c                          0x00000000   Number         0  adc.o ABSOLUTE
+    ..\\User\\Encoder.c                      0x00000000   Number         0  encoder.o ABSOLUTE
+    ..\\User\\FOC.c                          0x00000000   Number         0  foc.o ABSOLUTE
+    ..\\User\\TIM1.c                         0x00000000   Number         0  tim1.o ABSOLUTE
+    ..\\User\\TIM2.c                         0x00000000   Number         0  tim2.o ABSOLUTE
+    ..\\User\\UART.c                         0x00000000   Number         0  uart.o ABSOLUTE
+    ..\\User\\at32f4xx_it.c                  0x00000000   Number         0  at32f4xx_it.o ABSOLUTE
+    ..\\User\\flux_observer.c                0x00000000   Number         0  flux_observer.o ABSOLUTE
+    ..\\User\\hw_config.c                    0x00000000   Number         0  hw_config.o ABSOLUTE
+    ..\\User\\main.c                         0x00000000   Number         0  main.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    RESET                                    0x08000000   Section      368  startup_at32f413cx_md.o(RESET)
+    .ARM.Collect$$$$00000000                 0x08000170   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x08000170   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x08000174   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x08000178   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x08000178   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x08000178   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    .ARM.Collect$$$$0000000D                 0x08000180   Section        0  entry10a.o(.ARM.Collect$$$$0000000D)
+    .ARM.Collect$$$$0000000F                 0x08000180   Section        0  entry11a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00002712                 0x08000180   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    __lit__00000000                          0x08000180   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .text                                    0x08000184   Section       36  startup_at32f413cx_md.o(.text)
+    $v0                                      0x08000184   Number         0  startup_at32f413cx_md.o(.text)
+    .text                                    0x080001a8   Section        0  arm_cos_f32.o(.text)
+    .text                                    0x08000220   Section        0  arm_sin_f32.o(.text)
+    .text                                    0x080002a4   Section       36  init.o(.text)
+    i.ADC1_2_IRQHandler                      0x080002c8   Section        0  foc.o(i.ADC1_2_IRQHandler)
+    i.ADC_ClearFlag                          0x080005f0   Section        0  at32f4xx_adc.o(i.ADC_ClearFlag)
+    i.ADC_ClearINTPendingBit                 0x080005f6   Section        0  at32f4xx_adc.o(i.ADC_ClearINTPendingBit)
+    i.ADC_Ctrl                               0x08000600   Section        0  at32f4xx_adc.o(i.ADC_Ctrl)
+    i.ADC_ExternalTrigInjectedConvConfig     0x08000618   Section        0  at32f4xx_adc.o(i.ADC_ExternalTrigInjectedConvConfig)
+    i.ADC_ExternalTrigInjectedConvCtrl       0x0800062c   Section        0  at32f4xx_adc.o(i.ADC_ExternalTrigInjectedConvCtrl)
+    i.ADC_GetCalibrationStatus               0x08000642   Section        0  at32f4xx_adc.o(i.ADC_GetCalibrationStatus)
+    i.ADC_GetConversionValue                 0x08000656   Section        0  at32f4xx_adc.o(i.ADC_GetConversionValue)
+    i.ADC_GetFlagStatus                      0x0800065e   Section        0  at32f4xx_adc.o(i.ADC_GetFlagStatus)
+    i.ADC_GetINTStatus                       0x08000670   Section        0  at32f4xx_adc.o(i.ADC_GetINTStatus)
+    i.ADC_GetInjectedConversionValue         0x08000694   Section        0  at32f4xx_adc.o(i.ADC_GetInjectedConversionValue)
+    i.ADC_GetResetCalibrationStatus          0x080006b0   Section        0  at32f4xx_adc.o(i.ADC_GetResetCalibrationStatus)
+    i.ADC_INTConfig                          0x080006c4   Section        0  at32f4xx_adc.o(i.ADC_INTConfig)
+    i.ADC_Init                               0x080006dc   Section        0  at32f4xx_adc.o(i.ADC_Init)
+    i.ADC_InjectedChannelConfig              0x0800072c   Section        0  at32f4xx_adc.o(i.ADC_InjectedChannelConfig)
+    i.ADC_InjectedSequencerLengthConfig      0x080007ae   Section        0  at32f4xx_adc.o(i.ADC_InjectedSequencerLengthConfig)
+    i.ADC_RegularChannelConfig               0x080007c6   Section        0  at32f4xx_adc.o(i.ADC_RegularChannelConfig)
+    i.ADC_Reset                              0x08000880   Section        0  at32f4xx_adc.o(i.ADC_Reset)
+    i.ADC_RstCalibration                     0x080008bc   Section        0  at32f4xx_adc.o(i.ADC_RstCalibration)
+    i.ADC_SoftwareStartConvCtrl              0x080008c6   Section        0  at32f4xx_adc.o(i.ADC_SoftwareStartConvCtrl)
+    i.ADC_SoftwareStartInjectedConvCtrl      0x080008dc   Section        0  at32f4xx_adc.o(i.ADC_SoftwareStartInjectedConvCtrl)
+    i.ADC_StartCalibration                   0x080008f2   Section        0  at32f4xx_adc.o(i.ADC_StartCalibration)
+    i.ADC_StructInit                         0x080008fc   Section        0  at32f4xx_adc.o(i.ADC_StructInit)
+    i.ADC_get_Vbus                           0x08000910   Section        0  adc.o(i.ADC_get_Vbus)
+    i.ADC_get_offset                         0x08000964   Section        0  adc.o(i.ADC_get_offset)
+    i.ADC_init                               0x08000a30   Section        0  adc.o(i.ADC_init)
+    i.BusFault_Handler                       0x08000b70   Section        0  at32f4xx_it.o(i.BusFault_Handler)
+    i.DebugMon_Handler                       0x08000b74   Section        0  at32f4xx_it.o(i.DebugMon_Handler)
+    i.ENC_Get_Electrical_Angle               0x08000b78   Section        0  encoder.o(i.ENC_Get_Electrical_Angle)
+    i.EXTI9_5_IRQHandler                     0x08000c08   Section        0  encoder.o(i.EXTI9_5_IRQHandler)
+    i.EXTI_ClearIntPendingBit                0x08000c74   Section        0  at32f4xx_exti.o(i.EXTI_ClearIntPendingBit)
+    i.EXTI_GetIntStatus                      0x08000c80   Section        0  at32f4xx_exti.o(i.EXTI_GetIntStatus)
+    i.EXTI_Init                              0x08000ca8   Section        0  at32f4xx_exti.o(i.EXTI_Init)
+    i.Encoder_init                           0x08000d3c   Section        0  encoder.o(i.Encoder_init)
+    i.FOC_init                               0x08000dc0   Section        0  foc.o(i.FOC_init)
+    i.GPIO_Configuration                     0x08000ef0   Section        0  hw_config.o(i.GPIO_Configuration)
+    i.GPIO_EXTILineConfig                    0x08001050   Section        0  at32f4xx_gpio.o(i.GPIO_EXTILineConfig)
+    i.GPIO_Init                              0x08001090   Section        0  at32f4xx_gpio.o(i.GPIO_Init)
+    i.GPIO_PinsRemapConfig                   0x080011a8   Section        0  at32f4xx_gpio.o(i.GPIO_PinsRemapConfig)
+    i.GPIO_ReadInputDataBit                  0x080014f4   Section        0  at32f4xx_gpio.o(i.GPIO_ReadInputDataBit)
+    i.GPIO_ResetBits                         0x08001506   Section        0  at32f4xx_gpio.o(i.GPIO_ResetBits)
+    i.GPIO_SetBits                           0x0800150a   Section        0  at32f4xx_gpio.o(i.GPIO_SetBits)
+    i.GPIO_StructInit                        0x0800150e   Section        0  at32f4xx_gpio.o(i.GPIO_StructInit)
+    i.HardFault_Handler                      0x0800151e   Section        0  at32f4xx_it.o(i.HardFault_Handler)
+    i.ID_PID_Proc                            0x08001524   Section        0  foc.o(i.ID_PID_Proc)
+    i.IQ_PID_Proc                            0x08001600   Section        0  foc.o(i.IQ_PID_Proc)
+    i.MemManage_Handler                      0x080016dc   Section        0  at32f4xx_it.o(i.MemManage_Handler)
+    i.NMI_Handler                            0x080016e0   Section        0  at32f4xx_it.o(i.NMI_Handler)
+    i.NVIC_Configuration                     0x080016e2   Section        0  hw_config.o(i.NVIC_Configuration)
+    i.NVIC_Init                              0x08001784   Section        0  misc.o(i.NVIC_Init)
+    i.NVIC_PriorityGroupConfig               0x080017f4   Section        0  misc.o(i.NVIC_PriorityGroupConfig)
+    i.PendSV_Handler                         0x08001808   Section        0  at32f4xx_it.o(i.PendSV_Handler)
+    i.RCC_ADCCLKConfig                       0x0800180c   Section        0  at32f4xx_rcc.o(i.RCC_ADCCLKConfig)
+    i.RCC_AHBPeriphClockCmd                  0x08001828   Section        0  at32f4xx_rcc.o(i.RCC_AHBPeriphClockCmd)
+    i.RCC_APB1PeriphClockCmd                 0x08001848   Section        0  at32f4xx_rcc.o(i.RCC_APB1PeriphClockCmd)
+    i.RCC_APB1PeriphResetCmd                 0x08001868   Section        0  at32f4xx_rcc.o(i.RCC_APB1PeriphResetCmd)
+    i.RCC_APB2PeriphClockCmd                 0x08001888   Section        0  at32f4xx_rcc.o(i.RCC_APB2PeriphClockCmd)
+    i.RCC_APB2PeriphResetCmd                 0x080018a8   Section        0  at32f4xx_rcc.o(i.RCC_APB2PeriphResetCmd)
+    i.RCC_Configuration                      0x080018c8   Section        0  hw_config.o(i.RCC_Configuration)
+    i.RCC_GetClocksFreq                      0x08001908   Section        0  at32f4xx_rcc.o(i.RCC_GetClocksFreq)
+    i.RCC_StepModeCmd                        0x08001a70   Section        0  at32f4xx_rcc.o(i.RCC_StepModeCmd)
+    i.SVC_Handler                            0x08001a94   Section        0  at32f4xx_it.o(i.SVC_Handler)
+    i.SVPWM_Calc                             0x08001a98   Section        0  foc.o(i.SVPWM_Calc)
+    i.SetSysClock                            0x08001dac   Section        0  system_at32f4xx.o(i.SetSysClock)
+    SetSysClock                              0x08001dad   Thumb Code     8  system_at32f4xx.o(i.SetSysClock)
+    i.SetSysClockTo200MHSI                   0x08001db4   Section        0  system_at32f4xx.o(i.SetSysClockTo200MHSI)
+    SetSysClockTo200MHSI                     0x08001db5   Thumb Code   224  system_at32f4xx.o(i.SetSysClockTo200MHSI)
+    i.SysTick_Handler                        0x08001ea0   Section        0  at32f4xx_it.o(i.SysTick_Handler)
+    i.SystemInit                             0x08001ea4   Section        0  system_at32f4xx.o(i.SystemInit)
+    i.TI1_Config                             0x08001f28   Section        0  at32f4xx_tim.o(i.TI1_Config)
+    TI1_Config                               0x08001f29   Thumb Code   108  at32f4xx_tim.o(i.TI1_Config)
+    i.TI2_Config                             0x08001fa8   Section        0  at32f4xx_tim.o(i.TI2_Config)
+    TI2_Config                               0x08001fa9   Thumb Code   130  at32f4xx_tim.o(i.TI2_Config)
+    i.TI3_Config                             0x08002040   Section        0  at32f4xx_tim.o(i.TI3_Config)
+    TI3_Config                               0x08002041   Thumb Code   122  at32f4xx_tim.o(i.TI3_Config)
+    i.TI4_Config                             0x080020d0   Section        0  at32f4xx_tim.o(i.TI4_Config)
+    TI4_Config                               0x080020d1   Thumb Code   130  at32f4xx_tim.o(i.TI4_Config)
+    i.TIM1_Configuration                     0x08002168   Section        0  tim1.o(i.TIM1_Configuration)
+    i.TIM1_output                            0x08002280   Section        0  tim1.o(i.TIM1_output)
+    i.TIM1_shutdown                          0x080022a4   Section        0  tim1.o(i.TIM1_shutdown)
+    i.TIM2_Configuration                     0x080022c8   Section        0  tim2.o(i.TIM2_Configuration)
+    i.TMR1_BRK_TMR9_IRQHandler               0x0800230c   Section        0  tim1.o(i.TMR1_BRK_TMR9_IRQHandler)
+    i.TMR2_GLOBAL_IRQHandler                 0x08002340   Section        0  tim2.o(i.TMR2_GLOBAL_IRQHandler)
+    i.TMR_ARPreloadConfig                    0x080023b0   Section        0  at32f4xx_tim.o(i.TMR_ARPreloadConfig)
+    i.TMR_BRKDTConfig                        0x080023c8   Section        0  at32f4xx_tim.o(i.TMR_BRKDTConfig)
+    i.TMR_BRKDTStructInit                    0x080023e8   Section        0  at32f4xx_tim.o(i.TMR_BRKDTStructInit)
+    i.TMR_ClearFlag                          0x080023fa   Section        0  at32f4xx_tim.o(i.TMR_ClearFlag)
+    i.TMR_ClearITPendingBit                  0x08002400   Section        0  at32f4xx_tim.o(i.TMR_ClearITPendingBit)
+    i.TMR_Cmd                                0x08002406   Section        0  at32f4xx_tim.o(i.TMR_Cmd)
+    i.TMR_CtrlPWMOutputs                     0x0800241e   Section        0  at32f4xx_tim.o(i.TMR_CtrlPWMOutputs)
+    i.TMR_EncoderInterfaceConfig             0x0800243c   Section        0  at32f4xx_tim.o(i.TMR_EncoderInterfaceConfig)
+    i.TMR_GetCounter                         0x0800247e   Section        0  at32f4xx_tim.o(i.TMR_GetCounter)
+    i.TMR_GetFlagStatus                      0x08002484   Section        0  at32f4xx_tim.o(i.TMR_GetFlagStatus)
+    i.TMR_ICInit                             0x08002496   Section        0  at32f4xx_tim.o(i.TMR_ICInit)
+    i.TMR_ICStructInit                       0x08002504   Section        0  at32f4xx_tim.o(i.TMR_ICStructInit)
+    i.TMR_INTConfig                          0x08002516   Section        0  at32f4xx_tim.o(i.TMR_INTConfig)
+    i.TMR_OC1Init                            0x08002528   Section        0  at32f4xx_tim.o(i.TMR_OC1Init)
+    i.TMR_OC1PreloadConfig                   0x080025a4   Section        0  at32f4xx_tim.o(i.TMR_OC1PreloadConfig)
+    i.TMR_OC2Init                            0x080025b8   Section        0  at32f4xx_tim.o(i.TMR_OC2Init)
+    i.TMR_OC2PreloadConfig                   0x0800265c   Section        0  at32f4xx_tim.o(i.TMR_OC2PreloadConfig)
+    i.TMR_OC3Init                            0x08002678   Section        0  at32f4xx_tim.o(i.TMR_OC3Init)
+    i.TMR_OC3PreloadConfig                   0x08002718   Section        0  at32f4xx_tim.o(i.TMR_OC3PreloadConfig)
+    i.TMR_OC4Init                            0x0800272c   Section        0  at32f4xx_tim.o(i.TMR_OC4Init)
+    i.TMR_OC4PreloadConfig                   0x080027a4   Section        0  at32f4xx_tim.o(i.TMR_OC4PreloadConfig)
+    i.TMR_OCStructInit                       0x080027be   Section        0  at32f4xx_tim.o(i.TMR_OCStructInit)
+    i.TMR_Reset                              0x080027d4   Section        0  at32f4xx_tim.o(i.TMR_Reset)
+    i.TMR_SelectOutputTrigger                0x080028d8   Section        0  at32f4xx_tim.o(i.TMR_SelectOutputTrigger)
+    i.TMR_SetIC1DIV                          0x080028ea   Section        0  at32f4xx_tim.o(i.TMR_SetIC1DIV)
+    i.TMR_SetIC2DIV                          0x080028fc   Section        0  at32f4xx_tim.o(i.TMR_SetIC2DIV)
+    i.TMR_SetIC3DIV                          0x08002916   Section        0  at32f4xx_tim.o(i.TMR_SetIC3DIV)
+    i.TMR_SetIC4DIV                          0x08002928   Section        0  at32f4xx_tim.o(i.TMR_SetIC4DIV)
+    i.TMR_TimeBaseInit                       0x08002944   Section        0  at32f4xx_tim.o(i.TMR_TimeBaseInit)
+    i.TMR_TimeBaseStructInit                 0x080029ac   Section        0  at32f4xx_tim.o(i.TMR_TimeBaseStructInit)
+    i.USART1_IRQHandler                      0x080029c0   Section        0  uart.o(i.USART1_IRQHandler)
+    i.USART1_OUT                             0x08002a48   Section        0  uart.o(i.USART1_OUT)
+    i.USART_ClearITPendingBit                0x08002a88   Section        0  at32f4xx_usart.o(i.USART_ClearITPendingBit)
+    i.USART_Cmd                              0x08002aa6   Section        0  at32f4xx_usart.o(i.USART_Cmd)
+    i.USART_Configuration                    0x08002ac0   Section        0  uart.o(i.USART_Configuration)
+    i.USART_GetFlagStatus                    0x08002af0   Section        0  at32f4xx_usart.o(i.USART_GetFlagStatus)
+    i.USART_GetITStatus                      0x08002b0a   Section        0  at32f4xx_usart.o(i.USART_GetITStatus)
+    i.USART_Init                             0x08002b60   Section        0  at32f4xx_usart.o(i.USART_Init)
+    i.USART_ReceiveData                      0x08002c38   Section        0  at32f4xx_usart.o(i.USART_ReceiveData)
+    i.USART_SendData                         0x08002c42   Section        0  at32f4xx_usart.o(i.USART_SendData)
+    i.UsageFault_Handler                     0x08002c4a   Section        0  at32f4xx_it.o(i.UsageFault_Handler)
+    i.__scatterload_copy                     0x08002c4e   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x08002c5c   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x08002c5e   Section       14  handlers.o(i.__scatterload_zeroinit)
+    i.debug_data_out                         0x08002c6c   Section        0  uart.o(i.debug_data_out)
+    i.flux_observer                          0x08002d14   Section        0  flux_observer.o(i.flux_observer)
+    i.flux_observer_init                     0x08002fd8   Section        0  flux_observer.o(i.flux_observer_init)
+    i.main                                   0x080030c8   Section        0  main.o(i.main)
+    .constdata                               0x0800321c   Section       16  at32f4xx_rcc.o(.constdata)
+    APBAHBPscTable                           0x0800321c   Data           8  at32f4xx_rcc.o(.constdata)
+    ADCPscTable                              0x08003224   Data           8  at32f4xx_rcc.o(.constdata)
+    .constdata                               0x0800322c   Section     2052  arm_common_tables.o(.constdata)
+    .data                                    0x20000000   Section        7  main.o(.data)
+    .data                                    0x20000008   Section       36  flux_observer.o(.data)
+    .data                                    0x2000002c   Section       16  uart.o(.data)
+    .data                                    0x2000003c   Section        8  adc.o(.data)
+    .data                                    0x20000044   Section       12  encoder.o(.data)
+    .data                                    0x20000050   Section        9  tim2.o(.data)
+    .bss                                     0x2000005c   Section      140  foc.o(.bss)
+    .bss                                     0x200000e8   Section       52  flux_observer.o(.bss)
+    .bss                                     0x2000011c   Section       50  tim1.o(.bss)
+    .bss                                     0x20000150   Section       56  uart.o(.bss)
+    STACK                                    0x20000188   Section     1024  startup_at32f413cx_md.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv4$E$P$D$K$B$S$7EM$VFPi3$EXTD16$VFPS$VFMA$PE$A:L22UL41UL21$X:L11$S22US41US21$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OTIME$IEEEX$EBA8$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __decompress                              - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    __Vectors_Size                           0x00000170   Number         0  startup_at32f413cx_md.o ABSOLUTE
+    __Vectors                                0x08000000   Data           4  startup_at32f413cx_md.o(RESET)
+    __Vectors_End                            0x08000170   Data           0  startup_at32f413cx_md.o(RESET)
+    __main                                   0x08000171   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x08000171   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x08000175   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x08000179   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x08000179   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x08000179   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x08000179   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_final_cpp                           0x08000181   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000D)
+    __rt_final_exit                          0x08000181   Thumb Code     0  entry11a.o(.ARM.Collect$$$$0000000F)
+    Reset_Handler                            0x08000185   Thumb Code     8  startup_at32f413cx_md.o(.text)
+    ACC_IRQHandler                           0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    CAN1_RX1_IRQHandler                      0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    CAN1_SCE_IRQHandler                      0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    CAN2_RX0_IRQHandler                      0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    CAN2_RX1_IRQHandler                      0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    CAN2_SCE_IRQHandler                      0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    CAN2_TX_IRQHandler                       0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA1_Channel1_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA1_Channel2_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA1_Channel3_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA1_Channel4_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA1_Channel5_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA1_Channel6_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA1_Channel7_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA2_Channel1_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA2_Channel2_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA2_Channel3_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA2_Channel4_5_IRQHandler               0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    DMA2_Channel6_7_IRQHandler               0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    EXTI0_IRQHandler                         0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    EXTI15_10_IRQHandler                     0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    EXTI1_IRQHandler                         0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    EXTI2_IRQHandler                         0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    EXTI3_IRQHandler                         0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    EXTI4_IRQHandler                         0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    FLASH_IRQHandler                         0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    I2C1_ER_IRQHandler                       0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    I2C1_EV_IRQHandler                       0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    I2C2_ER_IRQHandler                       0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    I2C2_EV_IRQHandler                       0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    PVD_IRQHandler                           0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    RCC_IRQHandler                           0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    RTCAlarm_IRQHandler                      0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    RTC_IRQHandler                           0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    SDIO_IRQHandler                          0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    SPI1_IRQHandler                          0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    SPI2_IRQHandler                          0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    TAMPER_IRQHandler                        0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    TMR1_CC_IRQHandler                       0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    TMR1_OV_TMR10_IRQHandler                 0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    TMR1_TRG_COM_TMR11_IRQHandler            0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    TMR3_GLOBAL_IRQHandler                   0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    TMR4_GLOBAL_IRQHandler                   0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    TMR5_GLOBAL_IRQHandler                   0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    USART2_IRQHandler                        0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    USART3_IRQHandler                        0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    USBWakeUp_IRQHandler                     0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    USB_HP_CAN1_TX_IRQHandler                0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    USB_HP_IRQHandler                        0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    USB_LP_CAN1_RX0_IRQHandler               0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    USB_LP_IRQHandler                        0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    WWDG_IRQHandler                          0x0800019f   Thumb Code     0  startup_at32f413cx_md.o(.text)
+    arm_cos_f32                              0x080001a9   Thumb Code   108  arm_cos_f32.o(.text)
+    arm_sin_f32                              0x08000221   Thumb Code   118  arm_sin_f32.o(.text)
+    __scatterload                            0x080002a5   Thumb Code    28  init.o(.text)
+    __scatterload_rt2                        0x080002a5   Thumb Code     0  init.o(.text)
+    ADC1_2_IRQHandler                        0x080002c9   Thumb Code   744  foc.o(i.ADC1_2_IRQHandler)
+    ADC_ClearFlag                            0x080005f1   Thumb Code     6  at32f4xx_adc.o(i.ADC_ClearFlag)
+    ADC_ClearINTPendingBit                   0x080005f7   Thumb Code    10  at32f4xx_adc.o(i.ADC_ClearINTPendingBit)
+    ADC_Ctrl                                 0x08000601   Thumb Code    22  at32f4xx_adc.o(i.ADC_Ctrl)
+    ADC_ExternalTrigInjectedConvConfig       0x08000619   Thumb Code    16  at32f4xx_adc.o(i.ADC_ExternalTrigInjectedConvConfig)
+    ADC_ExternalTrigInjectedConvCtrl         0x0800062d   Thumb Code    22  at32f4xx_adc.o(i.ADC_ExternalTrigInjectedConvCtrl)
+    ADC_GetCalibrationStatus                 0x08000643   Thumb Code    20  at32f4xx_adc.o(i.ADC_GetCalibrationStatus)
+    ADC_GetConversionValue                   0x08000657   Thumb Code     8  at32f4xx_adc.o(i.ADC_GetConversionValue)
+    ADC_GetFlagStatus                        0x0800065f   Thumb Code    18  at32f4xx_adc.o(i.ADC_GetFlagStatus)
+    ADC_GetINTStatus                         0x08000671   Thumb Code    36  at32f4xx_adc.o(i.ADC_GetINTStatus)
+    ADC_GetInjectedConversionValue           0x08000695   Thumb Code    28  at32f4xx_adc.o(i.ADC_GetInjectedConversionValue)
+    ADC_GetResetCalibrationStatus            0x080006b1   Thumb Code    20  at32f4xx_adc.o(i.ADC_GetResetCalibrationStatus)
+    ADC_INTConfig                            0x080006c5   Thumb Code    24  at32f4xx_adc.o(i.ADC_INTConfig)
+    ADC_Init                                 0x080006dd   Thumb Code    70  at32f4xx_adc.o(i.ADC_Init)
+    ADC_InjectedChannelConfig                0x0800072d   Thumb Code   130  at32f4xx_adc.o(i.ADC_InjectedChannelConfig)
+    ADC_InjectedSequencerLengthConfig        0x080007af   Thumb Code    24  at32f4xx_adc.o(i.ADC_InjectedSequencerLengthConfig)
+    ADC_RegularChannelConfig                 0x080007c7   Thumb Code   184  at32f4xx_adc.o(i.ADC_RegularChannelConfig)
+    ADC_Reset                                0x08000881   Thumb Code    52  at32f4xx_adc.o(i.ADC_Reset)
+    ADC_RstCalibration                       0x080008bd   Thumb Code    10  at32f4xx_adc.o(i.ADC_RstCalibration)
+    ADC_SoftwareStartConvCtrl                0x080008c7   Thumb Code    22  at32f4xx_adc.o(i.ADC_SoftwareStartConvCtrl)
+    ADC_SoftwareStartInjectedConvCtrl        0x080008dd   Thumb Code    22  at32f4xx_adc.o(i.ADC_SoftwareStartInjectedConvCtrl)
+    ADC_StartCalibration                     0x080008f3   Thumb Code    10  at32f4xx_adc.o(i.ADC_StartCalibration)
+    ADC_StructInit                           0x080008fd   Thumb Code    18  at32f4xx_adc.o(i.ADC_StructInit)
+    ADC_get_Vbus                             0x08000911   Thumb Code    66  adc.o(i.ADC_get_Vbus)
+    ADC_get_offset                           0x08000965   Thumb Code   192  adc.o(i.ADC_get_offset)
+    ADC_init                                 0x08000a31   Thumb Code   312  adc.o(i.ADC_init)
+    BusFault_Handler                         0x08000b71   Thumb Code     4  at32f4xx_it.o(i.BusFault_Handler)
+    DebugMon_Handler                         0x08000b75   Thumb Code     2  at32f4xx_it.o(i.DebugMon_Handler)
+    ENC_Get_Electrical_Angle                 0x08000b79   Thumb Code   114  encoder.o(i.ENC_Get_Electrical_Angle)
+    EXTI9_5_IRQHandler                       0x08000c09   Thumb Code    86  encoder.o(i.EXTI9_5_IRQHandler)
+    EXTI_ClearIntPendingBit                  0x08000c75   Thumb Code     6  at32f4xx_exti.o(i.EXTI_ClearIntPendingBit)
+    EXTI_GetIntStatus                        0x08000c81   Thumb Code    34  at32f4xx_exti.o(i.EXTI_GetIntStatus)
+    EXTI_Init                                0x08000ca9   Thumb Code   142  at32f4xx_exti.o(i.EXTI_Init)
+    Encoder_init                             0x08000d3d   Thumb Code   122  encoder.o(i.Encoder_init)
+    FOC_init                                 0x08000dc1   Thumb Code   268  foc.o(i.FOC_init)
+    GPIO_Configuration                       0x08000ef1   Thumb Code   336  hw_config.o(i.GPIO_Configuration)
+    GPIO_EXTILineConfig                      0x08001051   Thumb Code    60  at32f4xx_gpio.o(i.GPIO_EXTILineConfig)
+    GPIO_Init                                0x08001091   Thumb Code   278  at32f4xx_gpio.o(i.GPIO_Init)
+    GPIO_PinsRemapConfig                     0x080011a9   Thumb Code   832  at32f4xx_gpio.o(i.GPIO_PinsRemapConfig)
+    GPIO_ReadInputDataBit                    0x080014f5   Thumb Code    18  at32f4xx_gpio.o(i.GPIO_ReadInputDataBit)
+    GPIO_ResetBits                           0x08001507   Thumb Code     4  at32f4xx_gpio.o(i.GPIO_ResetBits)
+    GPIO_SetBits                             0x0800150b   Thumb Code     4  at32f4xx_gpio.o(i.GPIO_SetBits)
+    GPIO_StructInit                          0x0800150f   Thumb Code    16  at32f4xx_gpio.o(i.GPIO_StructInit)
+    HardFault_Handler                        0x0800151f   Thumb Code     4  at32f4xx_it.o(i.HardFault_Handler)
+    ID_PID_Proc                              0x08001525   Thumb Code   208  foc.o(i.ID_PID_Proc)
+    IQ_PID_Proc                              0x08001601   Thumb Code   208  foc.o(i.IQ_PID_Proc)
+    MemManage_Handler                        0x080016dd   Thumb Code     4  at32f4xx_it.o(i.MemManage_Handler)
+    NMI_Handler                              0x080016e1   Thumb Code     2  at32f4xx_it.o(i.NMI_Handler)
+    NVIC_Configuration                       0x080016e3   Thumb Code   162  hw_config.o(i.NVIC_Configuration)
+    NVIC_Init                                0x08001785   Thumb Code   100  misc.o(i.NVIC_Init)
+    NVIC_PriorityGroupConfig                 0x080017f5   Thumb Code    10  misc.o(i.NVIC_PriorityGroupConfig)
+    PendSV_Handler                           0x08001809   Thumb Code     2  at32f4xx_it.o(i.PendSV_Handler)
+    RCC_ADCCLKConfig                         0x0800180d   Thumb Code    20  at32f4xx_rcc.o(i.RCC_ADCCLKConfig)
+    RCC_AHBPeriphClockCmd                    0x08001829   Thumb Code    26  at32f4xx_rcc.o(i.RCC_AHBPeriphClockCmd)
+    RCC_APB1PeriphClockCmd                   0x08001849   Thumb Code    26  at32f4xx_rcc.o(i.RCC_APB1PeriphClockCmd)
+    RCC_APB1PeriphResetCmd                   0x08001869   Thumb Code    26  at32f4xx_rcc.o(i.RCC_APB1PeriphResetCmd)
+    RCC_APB2PeriphClockCmd                   0x08001889   Thumb Code    26  at32f4xx_rcc.o(i.RCC_APB2PeriphClockCmd)
+    RCC_APB2PeriphResetCmd                   0x080018a9   Thumb Code    26  at32f4xx_rcc.o(i.RCC_APB2PeriphResetCmd)
+    RCC_Configuration                        0x080018c9   Thumb Code    62  hw_config.o(i.RCC_Configuration)
+    RCC_GetClocksFreq                        0x08001909   Thumb Code   326  at32f4xx_rcc.o(i.RCC_GetClocksFreq)
+    RCC_StepModeCmd                          0x08001a71   Thumb Code    32  at32f4xx_rcc.o(i.RCC_StepModeCmd)
+    SVC_Handler                              0x08001a95   Thumb Code     2  at32f4xx_it.o(i.SVC_Handler)
+    SVPWM_Calc                               0x08001a99   Thumb Code   764  foc.o(i.SVPWM_Calc)
+    SysTick_Handler                          0x08001ea1   Thumb Code     2  at32f4xx_it.o(i.SysTick_Handler)
+    SystemInit                               0x08001ea5   Thumb Code   106  system_at32f4xx.o(i.SystemInit)
+    TIM1_Configuration                       0x08002169   Thumb Code   262  tim1.o(i.TIM1_Configuration)
+    TIM1_output                              0x08002281   Thumb Code    30  tim1.o(i.TIM1_output)
+    TIM1_shutdown                            0x080022a5   Thumb Code    30  tim1.o(i.TIM1_shutdown)
+    TIM2_Configuration                       0x080022c9   Thumb Code    66  tim2.o(i.TIM2_Configuration)
+    TMR1_BRK_TMR9_IRQHandler                 0x0800230d   Thumb Code    38  tim1.o(i.TMR1_BRK_TMR9_IRQHandler)
+    TMR2_GLOBAL_IRQHandler                   0x08002341   Thumb Code    92  tim2.o(i.TMR2_GLOBAL_IRQHandler)
+    TMR_ARPreloadConfig                      0x080023b1   Thumb Code    24  at32f4xx_tim.o(i.TMR_ARPreloadConfig)
+    TMR_BRKDTConfig                          0x080023c9   Thumb Code    32  at32f4xx_tim.o(i.TMR_BRKDTConfig)
+    TMR_BRKDTStructInit                      0x080023e9   Thumb Code    18  at32f4xx_tim.o(i.TMR_BRKDTStructInit)
+    TMR_ClearFlag                            0x080023fb   Thumb Code     6  at32f4xx_tim.o(i.TMR_ClearFlag)
+    TMR_ClearITPendingBit                    0x08002401   Thumb Code     6  at32f4xx_tim.o(i.TMR_ClearITPendingBit)
+    TMR_Cmd                                  0x08002407   Thumb Code    24  at32f4xx_tim.o(i.TMR_Cmd)
+    TMR_CtrlPWMOutputs                       0x0800241f   Thumb Code    30  at32f4xx_tim.o(i.TMR_CtrlPWMOutputs)
+    TMR_EncoderInterfaceConfig               0x0800243d   Thumb Code    66  at32f4xx_tim.o(i.TMR_EncoderInterfaceConfig)
+    TMR_GetCounter                           0x0800247f   Thumb Code     6  at32f4xx_tim.o(i.TMR_GetCounter)
+    TMR_GetFlagStatus                        0x08002485   Thumb Code    18  at32f4xx_tim.o(i.TMR_GetFlagStatus)
+    TMR_ICInit                               0x08002497   Thumb Code   110  at32f4xx_tim.o(i.TMR_ICInit)
+    TMR_ICStructInit                         0x08002505   Thumb Code    18  at32f4xx_tim.o(i.TMR_ICStructInit)
+    TMR_INTConfig                            0x08002517   Thumb Code    18  at32f4xx_tim.o(i.TMR_INTConfig)
+    TMR_OC1Init                              0x08002529   Thumb Code   114  at32f4xx_tim.o(i.TMR_OC1Init)
+    TMR_OC1PreloadConfig                     0x080025a5   Thumb Code    18  at32f4xx_tim.o(i.TMR_OC1PreloadConfig)
+    TMR_OC2Init                              0x080025b9   Thumb Code   154  at32f4xx_tim.o(i.TMR_OC2Init)
+    TMR_OC2PreloadConfig                     0x0800265d   Thumb Code    26  at32f4xx_tim.o(i.TMR_OC2PreloadConfig)
+    TMR_OC3Init                              0x08002679   Thumb Code   150  at32f4xx_tim.o(i.TMR_OC3Init)
+    TMR_OC3PreloadConfig                     0x08002719   Thumb Code    18  at32f4xx_tim.o(i.TMR_OC3PreloadConfig)
+    TMR_OC4Init                              0x0800272d   Thumb Code   112  at32f4xx_tim.o(i.TMR_OC4Init)
+    TMR_OC4PreloadConfig                     0x080027a5   Thumb Code    26  at32f4xx_tim.o(i.TMR_OC4PreloadConfig)
+    TMR_OCStructInit                         0x080027bf   Thumb Code    20  at32f4xx_tim.o(i.TMR_OCStructInit)
+    TMR_Reset                                0x080027d5   Thumb Code   226  at32f4xx_tim.o(i.TMR_Reset)
+    TMR_SelectOutputTrigger                  0x080028d9   Thumb Code    18  at32f4xx_tim.o(i.TMR_SelectOutputTrigger)
+    TMR_SetIC1DIV                            0x080028eb   Thumb Code    18  at32f4xx_tim.o(i.TMR_SetIC1DIV)
+    TMR_SetIC2DIV                            0x080028fd   Thumb Code    26  at32f4xx_tim.o(i.TMR_SetIC2DIV)
+    TMR_SetIC3DIV                            0x08002917   Thumb Code    18  at32f4xx_tim.o(i.TMR_SetIC3DIV)
+    TMR_SetIC4DIV                            0x08002929   Thumb Code    26  at32f4xx_tim.o(i.TMR_SetIC4DIV)
+    TMR_TimeBaseInit                         0x08002945   Thumb Code    84  at32f4xx_tim.o(i.TMR_TimeBaseInit)
+    TMR_TimeBaseStructInit                   0x080029ad   Thumb Code    18  at32f4xx_tim.o(i.TMR_TimeBaseStructInit)
+    USART1_IRQHandler                        0x080029c1   Thumb Code   116  uart.o(i.USART1_IRQHandler)
+    USART1_OUT                               0x08002a49   Thumb Code    58  uart.o(i.USART1_OUT)
+    USART_ClearITPendingBit                  0x08002a89   Thumb Code    30  at32f4xx_usart.o(i.USART_ClearITPendingBit)
+    USART_Cmd                                0x08002aa7   Thumb Code    24  at32f4xx_usart.o(i.USART_Cmd)
+    USART_Configuration                      0x08002ac1   Thumb Code    40  uart.o(i.USART_Configuration)
+    USART_GetFlagStatus                      0x08002af1   Thumb Code    26  at32f4xx_usart.o(i.USART_GetFlagStatus)
+    USART_GetITStatus                        0x08002b0b   Thumb Code    84  at32f4xx_usart.o(i.USART_GetITStatus)
+    USART_Init                               0x08002b61   Thumb Code   210  at32f4xx_usart.o(i.USART_Init)
+    USART_ReceiveData                        0x08002c39   Thumb Code    10  at32f4xx_usart.o(i.USART_ReceiveData)
+    USART_SendData                           0x08002c43   Thumb Code     8  at32f4xx_usart.o(i.USART_SendData)
+    UsageFault_Handler                       0x08002c4b   Thumb Code     4  at32f4xx_it.o(i.UsageFault_Handler)
+    __scatterload_copy                       0x08002c4f   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x08002c5d   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x08002c5f   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    debug_data_out                           0x08002c6d   Thumb Code   138  uart.o(i.debug_data_out)
+    flux_observer                            0x08002d15   Thumb Code   654  flux_observer.o(i.flux_observer)
+    flux_observer_init                       0x08002fd9   Thumb Code   188  flux_observer.o(i.flux_observer_init)
+    main                                     0x080030c9   Thumb Code   300  main.o(i.main)
+    sinTable_f32                             0x0800322c   Data        2052  arm_common_tables.o(.constdata)
+    Region$$Table$$Base                      0x08003a30   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x08003a50   Number         0  anon$$obj.o(Region$$Table)
+    motor_run_flag                           0x20000000   Data           1  main.o(.data)
+    sys_state                                0x20000001   Data           1  main.o(.data)
+    fault_rst_cnt                            0x20000002   Data           2  main.o(.data)
+    led_blink_cnt                            0x20000004   Data           2  main.o(.data)
+    led_blink_flag                           0x20000006   Data           1  main.o(.data)
+    flux_in_wb                               0x20000008   Data           8  flux_observer.o(.data)
+    fluxS_in_wb                              0x20000010   Data           8  flux_observer.o(.data)
+    fluxR_in_wb                              0x20000018   Data           8  flux_observer.o(.data)
+    speed_calc_cnt                           0x20000020   Data           1  flux_observer.o(.data)
+    speed_acc                                0x20000024   Data           4  flux_observer.o(.data)
+    speed_now                                0x20000028   Data           4  flux_observer.o(.data)
+    USART1_RxCounter                         0x2000002c   Data           1  uart.o(.data)
+    USART1_RxReady                           0x2000002d   Data           1  uart.o(.data)
+    USART1_recv_begin                        0x2000002e   Data           1  uart.o(.data)
+    debug_data1                              0x20000030   Data           4  uart.o(.data)
+    debug_data2                              0x20000034   Data           4  uart.o(.data)
+    debug_data3                              0x20000038   Data           4  uart.o(.data)
+    Ia_offset                                0x2000003c   Data           4  adc.o(.data)
+    Ib_offset                                0x20000040   Data           4  adc.o(.data)
+    encoder_offset_num                       0x20000044   Data           2  encoder.o(.data)
+    encoder_num                              0x20000046   Data           2  encoder.o(.data)
+    encoder_theta                            0x20000048   Data           4  encoder.o(.data)
+    iifc_circle_cnt                          0x2000004c   Data           1  encoder.o(.data)
+    iifc_circle_flag                         0x2000004d   Data           1  encoder.o(.data)
+    z_pulse_get_cnt                          0x2000004e   Data           1  encoder.o(.data)
+    motor_run_dir                            0x2000004f   Data           1  encoder.o(.data)
+    tim2_1ms_flag                            0x20000050   Data           1  tim2.o(.data)
+    tim2_10ms_flag                           0x20000051   Data           1  tim2.o(.data)
+    tim2_10ms_cnt                            0x20000052   Data           1  tim2.o(.data)
+    tim2_100ms_flag                          0x20000053   Data           1  tim2.o(.data)
+    tim2_100ms_cnt                           0x20000054   Data           1  tim2.o(.data)
+    uart_send_flag                           0x20000055   Data           1  tim2.o(.data)
+    uart_send_cnt                            0x20000056   Data           2  tim2.o(.data)
+    switch_flag                              0x20000058   Data           1  tim2.o(.data)
+    Foc_input                                0x2000005c   Data          32  foc.o(.bss)
+    Foc_calc                                 0x2000007c   Data          40  foc.o(.bss)
+    Foc_output                               0x200000a4   Data          12  foc.o(.bss)
+    Id_PID                                   0x200000b0   Data          28  foc.o(.bss)
+    Iq_PID                                   0x200000cc   Data          28  foc.o(.bss)
+    Foc_observer                             0x200000e8   Data          52  flux_observer.o(.bss)
+    TMR_TimeBaseStructure                    0x2000011c   Data          16  tim1.o(.bss)
+    TMR_OCInitStructure                      0x2000012c   Data          20  tim1.o(.bss)
+    TMR_BDTRInitStructure                    0x20000140   Data          14  tim1.o(.bss)
+    USART1_RxBuffer                          0x20000150   Data          20  uart.o(.bss)
+    USART1_TxBuffer                          0x20000164   Data          20  uart.o(.bss)
+    USART_InitStructure                      0x20000178   Data          16  uart.o(.bss)
+    __initial_sp                             0x20000588   Data           0  startup_at32f413cx_md.o(STACK)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x08000171
+
+  Load Region LR_IROM1 (Base: 0x08000000, Size: 0x00003aac, Max: 0x00020000, ABSOLUTE)
+
+    Execution Region ER_IROM1 (Base: 0x08000000, Size: 0x00003a50, Max: 0x00020000, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x08000000   0x00000170   Data   RO          134    RESET               startup_at32f413cx_md.o
+    0x08000170   0x00000000   Code   RO         3002  * .ARM.Collect$$$$00000000  mc_w.l(entry.o)
+    0x08000170   0x00000004   Code   RO         3005    .ARM.Collect$$$$00000001  mc_w.l(entry2.o)
+    0x08000174   0x00000004   Code   RO         3008    .ARM.Collect$$$$00000004  mc_w.l(entry5.o)
+    0x08000178   0x00000000   Code   RO         3010    .ARM.Collect$$$$00000008  mc_w.l(entry7b.o)
+    0x08000178   0x00000000   Code   RO         3012    .ARM.Collect$$$$0000000A  mc_w.l(entry8b.o)
+    0x08000178   0x00000008   Code   RO         3013    .ARM.Collect$$$$0000000B  mc_w.l(entry9a.o)
+    0x08000180   0x00000000   Code   RO         3015    .ARM.Collect$$$$0000000D  mc_w.l(entry10a.o)
+    0x08000180   0x00000000   Code   RO         3017    .ARM.Collect$$$$0000000F  mc_w.l(entry11a.o)
+    0x08000180   0x00000004   Code   RO         3006    .ARM.Collect$$$$00002712  mc_w.l(entry2.o)
+    0x08000184   0x00000024   Code   RO          135    .text               startup_at32f413cx_md.o
+    0x080001a8   0x00000078   Code   RO         2843    .text               arm_cortexM4lf_math.lib(arm_cos_f32.o)
+    0x08000220   0x00000084   Code   RO         2899    .text               arm_cortexM4lf_math.lib(arm_sin_f32.o)
+    0x080002a4   0x00000024   Code   RO         3019    .text               mc_w.l(init.o)
+    0x080002c8   0x00000328   Code   RO         2527    i.ADC1_2_IRQHandler  foc.o
+    0x080005f0   0x00000006   Code   RO          258    i.ADC_ClearFlag     at32f4xx_adc.o
+    0x080005f6   0x0000000a   Code   RO          259    i.ADC_ClearINTPendingBit  at32f4xx_adc.o
+    0x08000600   0x00000016   Code   RO          260    i.ADC_Ctrl          at32f4xx_adc.o
+    0x08000616   0x00000002   PAD
+    0x08000618   0x00000014   Code   RO          265    i.ADC_ExternalTrigInjectedConvConfig  at32f4xx_adc.o
+    0x0800062c   0x00000016   Code   RO          266    i.ADC_ExternalTrigInjectedConvCtrl  at32f4xx_adc.o
+    0x08000642   0x00000014   Code   RO          267    i.ADC_GetCalibrationStatus  at32f4xx_adc.o
+    0x08000656   0x00000008   Code   RO          268    i.ADC_GetConversionValue  at32f4xx_adc.o
+    0x0800065e   0x00000012   Code   RO          270    i.ADC_GetFlagStatus  at32f4xx_adc.o
+    0x08000670   0x00000024   Code   RO          271    i.ADC_GetINTStatus  at32f4xx_adc.o
+    0x08000694   0x0000001c   Code   RO          272    i.ADC_GetInjectedConversionValue  at32f4xx_adc.o
+    0x080006b0   0x00000014   Code   RO          273    i.ADC_GetResetCalibrationStatus  at32f4xx_adc.o
+    0x080006c4   0x00000018   Code   RO          276    i.ADC_INTConfig     at32f4xx_adc.o
+    0x080006dc   0x00000050   Code   RO          277    i.ADC_Init          at32f4xx_adc.o
+    0x0800072c   0x00000082   Code   RO          278    i.ADC_InjectedChannelConfig  at32f4xx_adc.o
+    0x080007ae   0x00000018   Code   RO          280    i.ADC_InjectedSequencerLengthConfig  at32f4xx_adc.o
+    0x080007c6   0x000000b8   Code   RO          281    i.ADC_RegularChannelConfig  at32f4xx_adc.o
+    0x0800087e   0x00000002   PAD
+    0x08000880   0x0000003c   Code   RO          282    i.ADC_Reset         at32f4xx_adc.o
+    0x080008bc   0x0000000a   Code   RO          283    i.ADC_RstCalibration  at32f4xx_adc.o
+    0x080008c6   0x00000016   Code   RO          285    i.ADC_SoftwareStartConvCtrl  at32f4xx_adc.o
+    0x080008dc   0x00000016   Code   RO          286    i.ADC_SoftwareStartInjectedConvCtrl  at32f4xx_adc.o
+    0x080008f2   0x0000000a   Code   RO          287    i.ADC_StartCalibration  at32f4xx_adc.o
+    0x080008fc   0x00000012   Code   RO          288    i.ADC_StructInit    at32f4xx_adc.o
+    0x0800090e   0x00000002   PAD
+    0x08000910   0x00000054   Code   RO         2713    i.ADC_get_Vbus      adc.o
+    0x08000964   0x000000cc   Code   RO         2714    i.ADC_get_offset    adc.o
+    0x08000a30   0x00000140   Code   RO         2715    i.ADC_init          adc.o
+    0x08000b70   0x00000004   Code   RO         2452    i.BusFault_Handler  at32f4xx_it.o
+    0x08000b74   0x00000002   Code   RO         2453    i.DebugMon_Handler  at32f4xx_it.o
+    0x08000b76   0x00000002   PAD
+    0x08000b78   0x00000090   Code   RO         2753    i.ENC_Get_Electrical_Angle  encoder.o
+    0x08000c08   0x0000006c   Code   RO         2756    i.EXTI9_5_IRQHandler  encoder.o
+    0x08000c74   0x0000000c   Code   RO          687    i.EXTI_ClearIntPendingBit  at32f4xx_exti.o
+    0x08000c80   0x00000028   Code   RO          690    i.EXTI_GetIntStatus  at32f4xx_exti.o
+    0x08000ca8   0x00000094   Code   RO          691    i.EXTI_Init         at32f4xx_exti.o
+    0x08000d3c   0x00000084   Code   RO         2757    i.Encoder_init      encoder.o
+    0x08000dc0   0x00000130   Code   RO         2528    i.FOC_init          foc.o
+    0x08000ef0   0x00000160   Code   RO         2361    i.GPIO_Configuration  hw_config.o
+    0x08001050   0x00000040   Code   RO         1006    i.GPIO_EXTILineConfig  at32f4xx_gpio.o
+    0x08001090   0x00000116   Code   RO         1009    i.GPIO_Init         at32f4xx_gpio.o
+    0x080011a6   0x00000002   PAD
+    0x080011a8   0x0000034c   Code   RO         1011    i.GPIO_PinsRemapConfig  at32f4xx_gpio.o
+    0x080014f4   0x00000012   Code   RO         1013    i.GPIO_ReadInputDataBit  at32f4xx_gpio.o
+    0x08001506   0x00000004   Code   RO         1017    i.GPIO_ResetBits    at32f4xx_gpio.o
+    0x0800150a   0x00000004   Code   RO         1018    i.GPIO_SetBits      at32f4xx_gpio.o
+    0x0800150e   0x00000010   Code   RO         1019    i.GPIO_StructInit   at32f4xx_gpio.o
+    0x0800151e   0x00000004   Code   RO         2454    i.HardFault_Handler  at32f4xx_it.o
+    0x08001522   0x00000002   PAD
+    0x08001524   0x000000dc   Code   RO         2529    i.ID_PID_Proc       foc.o
+    0x08001600   0x000000dc   Code   RO         2530    i.IQ_PID_Proc       foc.o
+    0x080016dc   0x00000004   Code   RO         2455    i.MemManage_Handler  at32f4xx_it.o
+    0x080016e0   0x00000002   Code   RO         2456    i.NMI_Handler       at32f4xx_it.o
+    0x080016e2   0x000000a2   Code   RO         2362    i.NVIC_Configuration  hw_config.o
+    0x08001784   0x00000070   Code   RO         2313    i.NVIC_Init         misc.o
+    0x080017f4   0x00000014   Code   RO         2314    i.NVIC_PriorityGroupConfig  misc.o
+    0x08001808   0x00000002   Code   RO         2457    i.PendSV_Handler    at32f4xx_it.o
+    0x0800180a   0x00000002   PAD
+    0x0800180c   0x0000001c   Code   RO         1266    i.RCC_ADCCLKConfig  at32f4xx_rcc.o
+    0x08001828   0x00000020   Code   RO         1268    i.RCC_AHBPeriphClockCmd  at32f4xx_rcc.o
+    0x08001848   0x00000020   Code   RO         1270    i.RCC_APB1PeriphClockCmd  at32f4xx_rcc.o
+    0x08001868   0x00000020   Code   RO         1271    i.RCC_APB1PeriphResetCmd  at32f4xx_rcc.o
+    0x08001888   0x00000020   Code   RO         1273    i.RCC_APB2PeriphClockCmd  at32f4xx_rcc.o
+    0x080018a8   0x00000020   Code   RO         1274    i.RCC_APB2PeriphResetCmd  at32f4xx_rcc.o
+    0x080018c8   0x0000003e   Code   RO         2363    i.RCC_Configuration  hw_config.o
+    0x08001906   0x00000002   PAD
+    0x08001908   0x00000168   Code   RO         1279    i.RCC_GetClocksFreq  at32f4xx_rcc.o
+    0x08001a70   0x00000024   Code   RO         1301    i.RCC_StepModeCmd   at32f4xx_rcc.o
+    0x08001a94   0x00000002   Code   RO         2458    i.SVC_Handler       at32f4xx_it.o
+    0x08001a96   0x00000002   PAD
+    0x08001a98   0x00000314   Code   RO         2531    i.SVPWM_Calc        foc.o
+    0x08001dac   0x00000008   Code   RO            4    i.SetSysClock       system_at32f4xx.o
+    0x08001db4   0x000000ec   Code   RO            5    i.SetSysClockTo200MHSI  system_at32f4xx.o
+    0x08001ea0   0x00000002   Code   RO         2459    i.SysTick_Handler   at32f4xx_it.o
+    0x08001ea2   0x00000002   PAD
+    0x08001ea4   0x00000084   Code   RO            7    i.SystemInit        system_at32f4xx.o
+    0x08001f28   0x00000080   Code   RO         1537    i.TI1_Config        at32f4xx_tim.o
+    0x08001fa8   0x00000098   Code   RO         1538    i.TI2_Config        at32f4xx_tim.o
+    0x08002040   0x00000090   Code   RO         1539    i.TI3_Config        at32f4xx_tim.o
+    0x080020d0   0x00000098   Code   RO         1540    i.TI4_Config        at32f4xx_tim.o
+    0x08002168   0x00000118   Code   RO         2620    i.TIM1_Configuration  tim1.o
+    0x08002280   0x00000024   Code   RO         2621    i.TIM1_output       tim1.o
+    0x080022a4   0x00000024   Code   RO         2622    i.TIM1_shutdown     tim1.o
+    0x080022c8   0x00000042   Code   RO         2810    i.TIM2_Configuration  tim2.o
+    0x0800230a   0x00000002   PAD
+    0x0800230c   0x00000034   Code   RO         2623    i.TMR1_BRK_TMR9_IRQHandler  tim1.o
+    0x08002340   0x00000070   Code   RO         2811    i.TMR2_GLOBAL_IRQHandler  tim2.o
+    0x080023b0   0x00000018   Code   RO         1541    i.TMR_ARPreloadConfig  at32f4xx_tim.o
+    0x080023c8   0x00000020   Code   RO         1542    i.TMR_BRKDTConfig   at32f4xx_tim.o
+    0x080023e8   0x00000012   Code   RO         1543    i.TMR_BRKDTStructInit  at32f4xx_tim.o
+    0x080023fa   0x00000006   Code   RO         1547    i.TMR_ClearFlag     at32f4xx_tim.o
+    0x08002400   0x00000006   Code   RO         1548    i.TMR_ClearITPendingBit  at32f4xx_tim.o
+    0x08002406   0x00000018   Code   RO         1553    i.TMR_Cmd           at32f4xx_tim.o
+    0x0800241e   0x0000001e   Code   RO         1555    i.TMR_CtrlPWMOutputs  at32f4xx_tim.o
+    0x0800243c   0x00000042   Code   RO         1562    i.TMR_EncoderInterfaceConfig  at32f4xx_tim.o
+    0x0800247e   0x00000006   Code   RO         1572    i.TMR_GetCounter    at32f4xx_tim.o
+    0x08002484   0x00000012   Code   RO         1574    i.TMR_GetFlagStatus  at32f4xx_tim.o
+    0x08002496   0x0000006e   Code   RO         1576    i.TMR_ICInit        at32f4xx_tim.o
+    0x08002504   0x00000012   Code   RO         1577    i.TMR_ICStructInit  at32f4xx_tim.o
+    0x08002516   0x00000012   Code   RO         1578    i.TMR_INTConfig     at32f4xx_tim.o
+    0x08002528   0x0000007c   Code   RO         1582    i.TMR_OC1Init       at32f4xx_tim.o
+    0x080025a4   0x00000012   Code   RO         1585    i.TMR_OC1PreloadConfig  at32f4xx_tim.o
+    0x080025b6   0x00000002   PAD
+    0x080025b8   0x000000a4   Code   RO         1587    i.TMR_OC2Init       at32f4xx_tim.o
+    0x0800265c   0x0000001a   Code   RO         1590    i.TMR_OC2PreloadConfig  at32f4xx_tim.o
+    0x08002676   0x00000002   PAD
+    0x08002678   0x000000a0   Code   RO         1592    i.TMR_OC3Init       at32f4xx_tim.o
+    0x08002718   0x00000012   Code   RO         1595    i.TMR_OC3PreloadConfig  at32f4xx_tim.o
+    0x0800272a   0x00000002   PAD
+    0x0800272c   0x00000078   Code   RO         1597    i.TMR_OC4Init       at32f4xx_tim.o
+    0x080027a4   0x0000001a   Code   RO         1599    i.TMR_OC4PreloadConfig  at32f4xx_tim.o
+    0x080027be   0x00000014   Code   RO         1600    i.TMR_OCStructInit  at32f4xx_tim.o
+    0x080027d2   0x00000002   PAD
+    0x080027d4   0x00000104   Code   RO         1602    i.TMR_Reset         at32f4xx_tim.o
+    0x080028d8   0x00000012   Code   RO         1610    i.TMR_SelectOutputTrigger  at32f4xx_tim.o
+    0x080028ea   0x00000012   Code   RO         1620    i.TMR_SetIC1DIV     at32f4xx_tim.o
+    0x080028fc   0x0000001a   Code   RO         1621    i.TMR_SetIC2DIV     at32f4xx_tim.o
+    0x08002916   0x00000012   Code   RO         1622    i.TMR_SetIC3DIV     at32f4xx_tim.o
+    0x08002928   0x0000001a   Code   RO         1623    i.TMR_SetIC4DIV     at32f4xx_tim.o
+    0x08002942   0x00000002   PAD
+    0x08002944   0x00000068   Code   RO         1625    i.TMR_TimeBaseInit  at32f4xx_tim.o
+    0x080029ac   0x00000012   Code   RO         1626    i.TMR_TimeBaseStructInit  at32f4xx_tim.o
+    0x080029be   0x00000002   PAD
+    0x080029c0   0x00000088   Code   RO         2666    i.USART1_IRQHandler  uart.o
+    0x08002a48   0x00000040   Code   RO         2667    i.USART1_OUT        uart.o
+    0x08002a88   0x0000001e   Code   RO         2104    i.USART_ClearITPendingBit  at32f4xx_usart.o
+    0x08002aa6   0x00000018   Code   RO         2107    i.USART_Cmd         at32f4xx_usart.o
+    0x08002abe   0x00000002   PAD
+    0x08002ac0   0x00000030   Code   RO         2668    i.USART_Configuration  uart.o
+    0x08002af0   0x0000001a   Code   RO         2109    i.USART_GetFlagStatus  at32f4xx_usart.o
+    0x08002b0a   0x00000054   Code   RO         2110    i.USART_GetITStatus  at32f4xx_usart.o
+    0x08002b5e   0x00000002   PAD
+    0x08002b60   0x000000d8   Code   RO         2113    i.USART_Init        at32f4xx_usart.o
+    0x08002c38   0x0000000a   Code   RO         2120    i.USART_ReceiveData  at32f4xx_usart.o
+    0x08002c42   0x00000008   Code   RO         2124    i.USART_SendData    at32f4xx_usart.o
+    0x08002c4a   0x00000004   Code   RO         2460    i.UsageFault_Handler  at32f4xx_it.o
+    0x08002c4e   0x0000000e   Code   RO         3023    i.__scatterload_copy  mc_w.l(handlers.o)
+    0x08002c5c   0x00000002   Code   RO         3024    i.__scatterload_null  mc_w.l(handlers.o)
+    0x08002c5e   0x0000000e   Code   RO         3025    i.__scatterload_zeroinit  mc_w.l(handlers.o)
+    0x08002c6c   0x000000a8   Code   RO         2669    i.debug_data_out    uart.o
+    0x08002d14   0x000002c4   Code   RO         2585    i.flux_observer     flux_observer.o
+    0x08002fd8   0x000000f0   Code   RO         2586    i.flux_observer_init  flux_observer.o
+    0x080030c8   0x00000154   Code   RO         2400    i.main              main.o
+    0x0800321c   0x00000010   Data   RO         1305    .constdata          at32f4xx_rcc.o
+    0x0800322c   0x00000804   Data   RO         2979    .constdata          arm_cortexM4lf_math.lib(arm_common_tables.o)
+    0x08003a30   0x00000020   Data   RO         3021    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Base: 0x20000000, Size: 0x00000588, Max: 0x00008000, ABSOLUTE)
+
+    Base Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x00000007   Data   RW         2401    .data               main.o
+    0x20000007   0x00000001   PAD
+    0x20000008   0x00000024   Data   RW         2588    .data               flux_observer.o
+    0x2000002c   0x00000010   Data   RW         2671    .data               uart.o
+    0x2000003c   0x00000008   Data   RW         2716    .data               adc.o
+    0x20000044   0x0000000c   Data   RW         2759    .data               encoder.o
+    0x20000050   0x00000009   Data   RW         2812    .data               tim2.o
+    0x20000059   0x00000003   PAD
+    0x2000005c   0x0000008c   Zero   RW         2532    .bss                foc.o
+    0x200000e8   0x00000034   Zero   RW         2587    .bss                flux_observer.o
+    0x2000011c   0x00000032   Zero   RW         2624    .bss                tim1.o
+    0x2000014e   0x00000002   PAD
+    0x20000150   0x00000038   Zero   RW         2670    .bss                uart.o
+    0x20000188   0x00000400   Zero   RW          132    STACK               startup_at32f413cx_md.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+       608         38          0          8          0       2321   adc.o
+       794         22          0          0          0      17027   at32f4xx_adc.o
+       200         18          0          0          0       2334   at32f4xx_exti.o
+      1228         22          0          0          0       6639   at32f4xx_gpio.o
+        26          0          0          0          0       4630   at32f4xx_it.o
+       584         76         16          0          0       7361   at32f4xx_rcc.o
+      2116        178          0          0          0      23788   at32f4xx_tim.o
+       398          6          0          0          0       6622   at32f4xx_usart.o
+       384         62          0         12          0       2493   encoder.o
+       948        106          0         36         52       2605   flux_observer.o
+      2340        162          0          0        140       4578   foc.o
+       576         16          0          0          0       2070   hw_config.o
+       340         40          0          7          0       3421   main.o
+       132         22          0          0          0       1687   misc.o
+        36          8        368          0       1024        876   startup_at32f413cx_md.o
+       376         38          0          0          0     290181   system_at32f4xx.o
+       404         44          0          0         50       2748   tim1.o
+       178         20          0          9          0       1775   tim2.o
+       416         64          0         16         56       3799   uart.o
+
+    ----------------------------------------------------------------------
+     12122        942        416         92       1324     386955   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+        38          0          0          4          2          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         0          0       2052          0          0       4636   arm_common_tables.o
+       120         12          0          0          0      17018   arm_cos_f32.o
+       132         14          0          0          0        750   arm_sin_f32.o
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         8          4          0          0          0          0   entry2.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        30          0          0          0          0          0   handlers.o
+        36          8          0          0          0         68   init.o
+
+    ----------------------------------------------------------------------
+       338         42       2052          0          0      22472   Library Totals
+         0          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+       252         26       2052          0          0      22404   arm_cortexM4lf_math.lib
+        86         16          0          0          0         68   mc_w.l
+
+    ----------------------------------------------------------------------
+       338         42       2052          0          0      22472   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     12460        984       2468         92       1324     398231   Grand Totals
+     12460        984       2468         92       1324     398231   ELF Image Totals
+     12460        984       2468         92          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                14928 (  14.58kB)
+    Total RW  Size (RW Data + ZI Data)              1416 (   1.38kB)
+    Total ROM Size (Code + RO Data + RW Data)      15020 (  14.67kB)
+
+==============================================================================
+
